@@ -2,4 +2,4 @@ Stint Analyzer is an application that will record lap times for all drivers in a
 
 Also built in is some Discord Integration where you can share information on your Discord Server.  This requires a bot and more information can be found about this in the include documentation.
 
-https://youtu.be/wyMdxuxK__U
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE "Video Title")
