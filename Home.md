@@ -1,4 +1,4 @@
-[Go to the Latest Release](http://github.com/stintanalyzer/stintanalyzer/releases/latest)
+[Download the Latest Release](http://github.com/stintanalyzer/stintanalyzer/releases/latest)
 
 Thank you for taking a look at Stint Analyzer.
 
