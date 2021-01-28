@@ -9,4 +9,4 @@ Also built in is some Discord Integration where you can share information on you
 Click the image or link below for a YouTube video explaining how it works.
 https://www.youtube.com/watch?v=wyMdxuxK__U
 
-[![IMAGE ALT TEXT](http://i3.ytimg.com/vi/wyMdxuxK__U/maxresdefault.jpg)](https://www.youtube.com/watch?v=wyMdxuxK__U "Stint Analyzer")
+[![IMAGE ALT TEXT](https://cdn.discordapp.com/attachments/770994721064615936/804364730017120256/image_1.png)](https://www.youtube.com/watch?v=wyMdxuxK__U "Stint Analyzer")
