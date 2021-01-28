@@ -1,4 +1,4 @@
-[Click here for the Latest Release](http://github.com/stintanalyzer/releases/latest)
+[Click here for the Latest Release](http://github.com/stintanalyzer/stintanalyzer/releases/latest)
 
 Stint Analyzer is an application that will record lap times for all drivers in a session in your run group.  You can then compare these lap times with other drivers.  You can also export the data to a spreadsheet to further manipulate the data.  
 
