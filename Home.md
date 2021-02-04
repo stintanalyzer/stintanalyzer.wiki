@@ -1,6 +1,7 @@
 [Download the Latest Release](http://github.com/stintanalyzer/stintanalyzer/releases/latest)
 
 iRacing Forum Post: [https://members.iracing.com/jforum/posts/list/3788023.page](https://members.iracing.com/jforum/posts/list/3788023.page)
+Stint Analyzer FAQ: [https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
 
 Thank you for taking a look at Stint Analyzer.  
 
