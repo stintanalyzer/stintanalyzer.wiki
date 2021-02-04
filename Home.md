@@ -1,9 +1,10 @@
-[Download the Latest Release](http://github.com/stintanalyzer/stintanalyzer/releases/latest)
+## **[Download the Latest Release](http://github.com/stintanalyzer/stintanalyzer/releases/latest)**
 
-iRacing Forum Post: [https://members.iracing.com/jforum/posts/list/3788023.page](https://members.iracing.com/jforum/posts/list/3788023.page)
-Stint Analyzer FAQ: [https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
+**iRacing Forum Post**: [https://members.iracing.com/jforum/posts/list/3788023.page](https://members.iracing.com/jforum/posts/list/3788023.page)
 
-Thank you for taking a look at Stint Analyzer.  
+**Stint Analyzer FAQ**: [https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
+
+### Thank you for taking a look at Stint Analyzer.  
 
 Stint Analyzer is a windows based application that will record lap times for all drivers in a session in your run group.  This will average out your lap times into predefined intervals so that you can then compare these lap times with other drivers in your session.  You can also export the data to a csv file to be used to import into a spreadsheet to further manipulate the data.  You can graph the data against drivers in your session or compare lap times head to head with another person.  
 ![](https://cdn.discordapp.com/attachments/740205036084396044/797195918867824650/unknown.png)
