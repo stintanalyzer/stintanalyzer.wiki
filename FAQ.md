@@ -2,7 +2,7 @@
 Mainly because I don't want to feel obligated to make continual updates and bug fixes. I have a full time job and busy life already. I only get to race a few times a week so if I asked for a set price I would feel like I need to answer questions 24/7. If you like it you are more than welcome to make a donation like many have. You can make a donation to [https://www.paypal.com/paypalme/ImRickyT](https://www.paypal.com/paypalme/ImRickyT)
 
 **Where can I get the latest version**<br>
-[http://stintanalyzer.com](http://stintanalyzer.com)
+**[http://stintanalyzer.com](http://stintanalyzer.com)**
 
 **Why does the lap average not high light yellow immediately**
 I was trying not to use a lot of CPU processing power by updating it each time someone completes a lap so I schedule it to run every 10 or so seconds.
