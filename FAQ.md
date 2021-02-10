@@ -1,33 +1,33 @@
-**Why are you making this free**
+**Why are you making this free**<br>
 Mainly because I don't want to feel obligated to make continual updates and bug fixes. I have a full time job and busy life already. I only get to race a few times a week so if I asked for a set price I would feel like I need to answer questions 24/7. If you like it you are more than welcome to make a donation like many have. You can make a donation to [https://www.paypal.com/paypalme/ImRickyT](https://www.paypal.com/paypalme/ImRickyT)
 
 **Where can I get the latest version**<br>
 **[http://stintanalyzer.com](http://stintanalyzer.com)**
 
-**I'm having trouble installing**
+**I'm having trouble installing**<br>
 Your virus scanner/firewall might be stopping you from being able to run or install Stint Analyzer. You might have to create an exception for the software to run. Since I'm just a small time 3rd party developer some virus scanners will detect this as suspicious software.  
 
-**Why does the lap average not highlight yellow immediately**
+**Why does the lap average not highlight yellow immediately**<br>
 I was trying not to use a lot of CPU processing power by updating it each time someone completes a lap so I schedule it to run every 10 or so seconds.
 
-**How do I learn more about setting up Discord**
+**How do I learn more about setting up Discord**<br>
 Click on help / documentation it's explained in detail there. I hope to do a video on setting it up one day, but haven't yet. 
 
-**Will this post to other social media accounts**
+**Will this post to other social media accounts**<br>
 No, and there current is no plans to do so.
 
-**What is the Add Friend when I right click on a lap grid**
+**What is the Add Friend when I right click on a lap grid**<br>
 Add friends serve two purposes, it will sort your friends to the top of the list to make them easier to find.  Also when using the Discord Status Messages it will add your friends that are in the same race to the Discord messages what position they are in.
 
-**How do I get my data into Excel or Google Sheets**
+**How do I get my data into Excel or Google Sheets**<br>
 There are a couple of ways.  You can export the data to CSV format and open in both Excel and Google Sheets. Also you can double click on a Stint and go to the Stint Summary and highlight the lap times and press Ctrl-C to copy and Ctrl-V to paste into the spreadsheet software.
 
-**Does any of the data get shared**
+**Does any of the data get shared**<br>
 Only to the people you share it to manually by giving them screen shots, CSV data files, or the session JSON file. In the future this might be a feature but users would be able to Opt In or Out of using this feature.  The only call to the internet for this software is Discord Messaging and to check if a new version is available.
 
-**The lap grid is cluttered can I do something about that**
+**The lap grid is cluttered can I do something about that**<br>
 Under options you have several things you can do.  You can select show only my stints, show only current stints, or show only current stints in a race session.  
 
-**Caution laps seem to skew the averages**
+**Caution laps seem to skew the averages**<br>
 Under options you can specify Do Not Count Caution Laps.  This will remove them.  Although it will start counting the next lap after green and you still may not be fully up to speed on the first lap but this will help.  When I developed this it was more for a practice tool.
 
