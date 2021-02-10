@@ -4,7 +4,10 @@ Mainly because I don't want to feel obligated to make continual updates and bug 
 **Where can I get the latest version**<br>
 **[http://stintanalyzer.com](http://stintanalyzer.com)**
 
-**Why does the lap average not high light yellow immediately**
+**I'm having trouble installing**
+Your virus scanner/firewall might be stopping you from being able to run or install Stint Analyzer. You might have to create an exception for the software to run. Since I'm just a small time 3rd party developer some virus scanners will detect this as suspicious software.  
+
+**Why does the lap average not highlight yellow immediately**
 I was trying not to use a lot of CPU processing power by updating it each time someone completes a lap so I schedule it to run every 10 or so seconds.
 
 **How do I learn more about setting up Discord**
