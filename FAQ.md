@@ -14,7 +14,7 @@ I was trying not to use a lot of CPU processing power by updating it each time s
 Click on help / documentation it's explained in detail there. I hope to do a video on setting it up one day, but haven't yet. 
 
 **Will this post to other social media accounts**<br>
-No, and there current is no plans to do so.
+No, and there currently is no plans to do so.
 
 **What is the Add Friend when I right click on a lap grid**<br>
 Add friends serve two purposes, it will sort your friends to the top of the list to make them easier to find.  Also when using the Discord Status Messages it will add your friends that are in the same race to the Discord messages what position they are in.
