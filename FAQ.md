@@ -31,3 +31,6 @@ Under options you have several things you can do.  You can select show only my s
 **Caution laps seem to skew the averages**<br>
 Under options you can specify Do Not Count Caution Laps.  This will remove them.  Although it will start counting the next lap after green and you still may not be fully up to speed on the first lap but this will help.  When I developed this it was more for a practice tool.
 
+**How do I setup the Discord Integration**<br>
+If you click on Help/Documentation there are steps at the bottom of the documentation on how to setup the bot. Also I created this YouTube video to hopefully walk through the steps of setting it up.  
+https://youtu.be/s0u4cSkZcPo
