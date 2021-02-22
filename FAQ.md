@@ -33,4 +33,10 @@ Under options you can specify Do Not Count Caution Laps.  This will remove them.
 
 **How do I setup the Discord Integration**<br>
 If you click on Help/Documentation there are steps at the bottom of the documentation on how to setup the bot. Also I created this YouTube video to hopefully walk through the steps of setting it up.  
-https://youtu.be/s0u4cSkZcPo
+**https://youtu.be/s0u4cSkZcPo**
+
+**How do other team members use the bot**
+Each member of the team will need the Client ID and the Token. They will put this information into the SA Discord Setup screen and enable all the options.
+
+**A driver left our team and Stint Analyzer is still sending messages**
+If a driver leaves the team and you want the messages from this team member to stop, you will need to regenerate the Bot Token. Go to **https://discord.com/developers/applications/** and go to the Bot tab and under token click Regenerate.  Then you will need to copy this new Token and paste it into the SA Discord Setup Bot Token Field.  
