@@ -35,8 +35,11 @@ Under options you can specify Do Not Count Caution Laps.  This will remove them.
 If you click on Help/Documentation there are steps at the bottom of the documentation on how to setup the bot. Also I created this YouTube video to hopefully walk through the steps of setting it up.  
 **https://youtu.be/s0u4cSkZcPo**
 
-**How do other team members use the bot**<br>
+**How do other team members use the Discord Bot**<br>
 Each member of the team will need the Client ID and the Token. They will put this information into the SA Discord Setup screen and enable all the options.
+
+**Some of the Discord messages are annoying can I only have certain ones?**
+If you blank out the message, it will not send a message.  You can customize the messages to better suit your team. You can add your Twitch, YouTube, or Facebook, and/or Twitter url to the messages or reword them to make more sense for you.  I do have some canned phrases like converting laps to timed races ect.  
 
 **A driver left our team and Stint Analyzer is still sending messages**<br>
 If a driver leaves the team and you want the messages from this team member to stop, you will need to regenerate the Bot Token. Go to **https://discord.com/developers/applications/** and go to the Bot tab and under token click Regenerate.  Then you will need to copy this new Token and paste it into the SA Discord Setup Bot Token Field.  
