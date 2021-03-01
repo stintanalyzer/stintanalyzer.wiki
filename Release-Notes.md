@@ -1,5 +1,6 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
+**Version 2.0.0.25**
 * Tire Temp/Wear Comparison - this will show the tire wear/temp for several stints. The setup name is also on the grid to the right.
 ![](https://cdn.discordapp.com/attachments/740205036084396044/814624685424771082/unknown.png)
 
