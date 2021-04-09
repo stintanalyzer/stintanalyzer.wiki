@@ -11,7 +11,7 @@ Your virus scanner/firewall might be stopping you from being able to run or inst
 I was trying not to use a lot of CPU processing power by updating it each time someone completes a lap so I schedule it to run every 10 or so seconds.
 
 **How do I learn more about setting up Discord**<br>
-Click on help / documentation it's explained in detail there. I hope to do a video on setting it up one day, but haven't yet. 
+Click on help / documentation it's explained in detail there. Also created a YouTube video to show how to set it up. [https://youtu.be/s0u4cSkZcPo](https://youtu.be/s0u4cSkZcPo)
 
 **Will this post to other social media accounts**<br>
 No, and there currently is no plans to do so.
@@ -23,7 +23,7 @@ Add friends serve two purposes, it will sort your friends to the top of the list
 There are a couple of ways.  You can export the data to CSV format and open in both Excel and Google Sheets. Also you can double click on a Stint and go to the Stint Summary and highlight the lap times and press Ctrl-C to copy and Ctrl-V to paste into the spreadsheet software.
 
 **Does any of the data get shared**<br>
-Only to the people you share it to manually by giving them screen shots, CSV data files, or the session JSON file. In the future this might be a feature but users would be able to Opt In or Out of using this feature.  The only call to the internet for this software is Discord Messaging and to check if a new version is available.
+Only to the people you share with manually by giving them screen shots, CSV data files, or the session JSON file. In the future this might be a feature but users would be able to Opt In or Out of using this feature.  The only call to the internet for this software is Discord Messaging and to check if a new version is available.
 
 **The lap grid is cluttered can I do something about that**<br>
 Under options you have several things you can do.  You can select show only my stints, show only current stints, or show only current stints in a race session.  
@@ -47,5 +47,3 @@ If a driver leaves the team and you want the messages from this team member to s
 **Sound volume for SA loud/quiet or select another sound device**<br>
 With Stint Analyzer open, on the taskbar right click on your sound speaker and select Open Sound Settings.  To down to the bottom where it says Advanced sound options and click App Volume and Device Preferences.  Scroll down until you find Stint Analyzer.  Here you can adjust the volume and which device the sounds play on.  
 
-**Can I replace the sound files with my own?**<br>
-Yes, if you navigate to C:\Program Files (x86)\Stint Analyzer you will see all the wav files located here.  If Play a Sound for New Average is selected SA_Beep.wav will be the sound file played.  If Play a Sound for New Stint is selected SA_Beep2.wav is played.  New feature coming #soon.  If Say New Lap Average is selected LapXAvg.wav is played. This does not report the lap times only that a new lap x average has been calculated. This was requested by a VR user. 
