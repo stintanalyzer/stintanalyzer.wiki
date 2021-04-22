@@ -1,4 +1,159 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
+**2.0.0.36**
+
+<li>
+Under the Stint Analyzer Configuration Screen you can now select on the graph to display lap times every x laps.  The default is 1
+</li>
+<li>
+Also Under the Stint Analyzer Configuration Screen you can now hide the fastest laptime from the grid
+</li>
+<li>
+Fixed a issue with clicking the Clear button while the Sim is not running causes an error. Thanks Devin
+</li>
+<li>
+Added the ability to delete a Discord Attachment from the Documents/StintAnalyzer Folder after it is sent to Discord. When sending an attachment to Discord there is
+a checkbox that says Delete After Posting to Discord. It will remember if you selected it for the next time you send.  If you click No to send it to Discord it will not 
+delete the attachment.  
+</li>
+
+
+<h2>Version 2.0.0.35</h2>
+<ul>
+<li><b>New Feature - Compare 2 Setups</b><br> 
+<a href="https://youtu.be/7-5PiIHM2Oc"><h3>Click to watch a YouTube Video explaining</h3></a><br>
+You can now compare 2 setups. This will only work for your own stints<br>
+In the <b>app.ini</b> file, you must have the following flag set to on which it is by default.<br>
+[Misc]<br>
+irsdkLogSetup=1    ; Log the current setup to telemetry
+<br><br>
+Next you will need to set SA to log your setup.  You can click Options and <b>Save Setup in Stint Data.</b>  <br>
+Load a setup in the car, turn a timed lap (meaning the lap shows on the grid).  Click the checkbox beside the Stint and click the Compare 2 Setups Button This will bring up a new 
+screen that will allow you to see the setup.  You can compare 2 different stints and see the changes in the setup. Any differences will be highlighted in red.<br> 
+<img style="width: auto; height: auto; border:1px solid black;" src="https://cdn.discordapp.com/attachments/740205036084396044/829855119788998676/unknown.png"/>
+</li>
+<li>Fixed the Discord Attachment still trying to send if you hit cancel
+</li>
+<li>Fixed a bug in the sorting of Bucket 8.  
+</li>
+<li>Fixed an issue with importing laps from another session if that driver was not in this session</li>
+<li>Found a possible issue with after hitting the clear button, drivers might not get re-loaded.  If you hit clear it will try to reload all the drivers in the current session
+before continuing.</li>
+</ul>
+
+
+**2.0.0.33**
+Sorry for all the quick updates, I really hope this is the last one for a bit
+
+* Changed the graph to toggle whether to show the lap times on the graph or not, this makes the graph not as busy with a lot of stints listed.  Also added the setup name if known to the graph legend. This will only be populated on new data.  Opening a old SA Session will not display it.
+
+
+**2.0.0.32**
+Ok, sorry for having such a quick update but found a couple of bugs and a small enhancement I wanted to make.  
+
+* Added a couple of Links under the help menu. There is now a link Stint Analyzer Facebook Page, you can take a survey, and also contact support. Hopefully this will help in communication.
+* Found a bug with the highlighting the 4th bucket on the fast lap average and fixed it.
+* Found a bug with highlighting the current stint when sorted by a different column
+* Added Text-To-Speech to say "That's your fastest lap" for the session. This is only for your laps, not if someone else puts up a faster lap
+* Added Text-To-Speech to say "Fastest x Lap Average" when you run your fastest bucket average for the session. If it's your first lap it will just say "x Lap Average".
+
+**2.0.0.31**
+
+This might be the last update for a bit unless someone uncovers a bug that needs addressing.  I feel like it's at a pretty descent place at the moment and with this update I feel like this might check off a couple of requests that have been made.  
+
+Also would you mind taking a small survey about Stint Analyzer by clicking on the link?  
+## **https://forms.gle/NxTcACqEeYLrYSnK9**
+
+Lastly you can follow Stint Analyzer on Facebook 
+## **https://www.facebook.com/groups/2825547117719286**
+
+* One of the most requested features was to allow for custom lap averages. This release will allow you to put up to 15 custom lap average buckets. If you make a bucket 0 it will not be shown. I set some custom values similar to what I have hardcoded now. But I can see that short tracks probably want to increase the lap count since you can run 10 laps pretty quickly. To change this click on Options and Stint Analyzer Configuration.
+<br>
+
+![](https://cdn.discordapp.com/attachments/740205036084396044/827930152331771914/unknown.png)
+
+
+* Also along the same lines is a running average. This will be an average of the last x laps. This can be adjusted on the same screen as above. If you make it 0 the column will be hidden. The default value is 10
+* Since you can now create your own custom lap averages I changed the Say Lap Averages and Say New Stint to use Text-To-Speech. So that it can be any value
+* Added a button to remove selected stints. You can click the checkbox on the grid and click Remove Selected Stints and the Stints will be removed. If you do this by accident you can click on options and Restore All Stints.
+* Added 2 new Discord Placeholders called {TEAM_NAME} and {FRIEND_TEAM_NAME}. If it is a team event {DRIVER_NAME} and {FRIEND_NAME} will be replaceed with Name - Team Name (ie: Ricky Thompson - Team Stint Analyzer)
+* Some small tweaks to the overlay. Moved a few things around to hopefully make it a little easier to read. Once you are under 5 laps to needing to pit the font changes to red.
+
+
+**2.0.0.30**
+* Discord Messages weren't being reset correctly if you clicked the reset Discord Messages Button or on Initial Install.
+
+
+**2.0.0.28**
+I skipped around a little on the releases for this one just because I made some changes and testers found a few issues and I fixed them in another release.
+
+Anyway onto the notes:
+* Updated the PDF documentation to closer reflect the current state of the app.
+* **PLEASE READ** This is very BETA but I added an overlay to show current stint information.  This comes defaulted to off.  If this causes you stutters or any performance issues please turn it off.  I debated even releasing it but it works well on my system but it's pretty recent system.  This isn't really meant for streaming or anything just wanted to give some basic information about your current stint.  The overlay should only show while you are in the car.  There are currently 2 options, Show Overlay and Make Overlay Transparent. Show Overlay toggles whether it is shown or not.  Make Overlay Transparent might not do what you think.  If the Make Overlay Transparent is not checked, this allows you to move the overlay around on the screen by clicking and dragging the window around. Once you have the position set you can then Make Overlay Transparent. Why is that important? This allows you to be able to click through the overlay if you need to. Also iRacing needs to be the focus window after you get everything set. This will only work in Window mode in iRacing and will not work in full screen mode like most overlays. The information on the overlay is Current Lap, Laps Remaining or Time, Last Pit Lap, Laps you have ran so far this stint and the current running average, Best Lap This Stint and Time, and Fuel Remaining.  I also attempt to show you the last fuel stop and the amount of fuel to take.  This is conservative values because I didn't want anyone to run out of gas due to some miscalculations.  There are other apps out there that are probably more accurate.  I use SimRacingApps and a widget I wrote called PitBoard available on the SRA Facebook Group and this is what it was kind of themed after.  
+
+![](https://cdn.discordapp.com/attachments/740205036084396044/817491776490700870/unknown.png)
+
+* New Discord placeholder {SOF} for Strength of field
+* Reworked all the Discord placeholders. The capitalization/lower case were causing some users problems with spelling so I made everything capital letters and underscores between the words.
+
+
+{AIR_TEMP} = Air Temperature
+{CAR_NAME} = Name iRacing supplies for the car name
+{CAR_NUMBER} = Your car number
+{CAUTIONS} = Number of Cautions during the race
+{CURRENT_LAP} = Current Lap the leader is on
+{FINISH_POSITION} = Race Finish Position
+{DRIVER_NAME} = Your iRacing Name
+{INCIDENTS} = The number of incidents you have gotten so far if team event it will show both the team and driver
+{LEADER} = Current leader
+{LINK} = Race result link to the iRacing Website
+{POLE_WINNER} = Pole Winner from Qualifying Session
+{POLE_WINNER_LAP_TIME} = Pole Winners Lap Time from Qualifying Session if they qualify. If not, it will be -1
+{POSITION} = Your current position
+{QUALIFY_TIME} = Your Lap Time form Qualifying Session if you qualify. If not, it will be -1
+{RACE_LENGTH} = Total Laps or time
+{RACE_REMAINING} = Laps or time remaining
+{RACE_WINNER} = Race Winner
+{RELATIVE_HUMIDITY} = Relative Humidity
+{SESSION_TYPE} = Session Type (practice, offline test, warmup qualifying, race)
+{SIM_TIME} = Track Time of Day
+{SKIES} = Partly Cloud, Mostly Cloudy, Clear, Overcast
+{SOF} = Strength of Field for the session
+{START_POSITION} = Start position from Qualifying
+{TRACK_NAME} = Name of the Track
+{TRACK_STATE} = Track State Usage
+{TRACK_TEMP} = Track Temperature
+{WIND_DIRECTION} = The wind direction N, NE, E, SE, S, SW, W, NW
+{WIND_SPEED} = Wind Speed
+
+**MultiClass**
+{CLASS} = Class name
+{CLASS_FINISH_POSITION} = Class Finish Position
+{CLASS_LEADER} = Current Class Leader
+{CLASS_POLE_WINNER} = Class Pole Winner
+{CLASS_POLE_WINNER_LAP_TIME} = Class Pole Winner Laptime
+{CLASS_POSITION} = Class Current Position
+{CLASS_RACE_WINNER} = Class Race Winner
+{CLASS_START_POSITION} = Class Start Position
+
+**Friend**
+{FRIEND_START_POSITION} = Friend Start Position
+{FRIEND_QUALIFY_TIME} = Friend Qualifying Time
+{FRIEND_CLASS_START_POSITION} = Friend Class Start Position
+{FRIEND_CURRENT_POSITION} = Friend Current Position
+{FRIEND_CLASS_CURRENT_POSITION} = Friend Class Current Position
+{FRIEND_FINISH_POSITION} = Friend Finish Position
+{FRIEND_CLASS_FINISH_POSITION} = Friend Class Finish Position
+{FRIEND_NAME} = Friends Name
+{FRIEND_CLASS} = Friends Class Name
+{FRIEND_CAR_NAME} = Friends Car Name
+
+
+**Version 2.0.0.26**
+* More information added to the Stint Summary Screen.  Gave the user the ability to manually enter the Hot Tire Pressures to see the PSI build over the run.  This also shows the Cross Temp/PSI build use these how you see fit.
+![](https://cdn.discordapp.com/attachments/740205036084396044/817204467199246346/unknown.png)
+* Added Track State to the data screens
+* Added {WEATHER} and {TRACK_STATE} to discord place holders
+
 
 **Version 2.0.0.25**
 * Tire Temp/Wear Comparison - this will show the tire wear/temp for several stints. The setup name is also on the grid to the right.
