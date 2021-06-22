@@ -1,7 +1,29 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
-
+<h2>Version 2.0.0.43</h2>
+<ul>
+<li>
+Race Mode - A couple of new options on the Stint Analyzer Configuration Screen for Race Mode.  This will allow you the option to sort by overall position and 
+show the gap from the leader and/or the gap to the driver ahead.  I recommend clicking on options and selecting Show Only Current Stints during Race Sessions under options to reduce the 
+amount of data that shows up during a race session. All are Defaulted to Off
+</li>
+<li> 
+Added the ability to add notes to a stint. To do this Right-Click on a row and click Add Note.  Also if you double click on a row to pull up the stint summary there is a new button 
+at the bottom for notes. This is just free text and please don't ask for a full blown text editor, I looked into it and it's not fun. There is also a new column called Notes in the grid. 
+If it contains an asterisk (*) then a note exists otherwise a note doesn't exist.  This column can be turned on/off in the Stint Analyzer Configuration access from the file 
+menu under options.  
+</li>
+<li>
+Added new column Last Pit Stop.  This can be turned on and off in the Stint Analyzer Configuration like several columns and is only displayed in race mode. Default is Off
+</li>
+<li>
+Bug: Fixed an issue with the RR Outside Tire Temp on the overlay showing the RF Outside Tire Temp.
+</li>
+<li>
+Release notes on a new version will now open the GitHub Release notes page to keep from having to put these in multiple places.  
+</li>
+</ul>
 <h2>Version 2.0.0.42</h2>
 <ul>
 <li>
