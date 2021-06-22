@@ -2,6 +2,8 @@ Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
 <h2>Version 2.0.0.43</h2>
+
+<h3>I would like to consider this a Beta Release as it has some descent size changes. Please let me know if you have any issues. </h3>
 <ul>
 <li>
 Race Mode - A couple of new options on the Stint Analyzer Configuration Screen for Race Mode.  This will allow you the option to sort by overall position and 
