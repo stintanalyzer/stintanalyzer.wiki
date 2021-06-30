@@ -1,6 +1,13 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
+
+<h2>Version 2.0.0.44</h2>
+<ul>
+<li>
+Some bug fixes due to the addition of race mode.  Most notably updating last laptime with a -1.
+</li>
+</ul>
 <h2>Version 2.0.0.43</h2>
 
 <h3>I would like to consider this a Beta Release as it has some descent size changes. Please let me know if you have any issues. </h3>
