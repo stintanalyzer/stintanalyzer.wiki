@@ -1,7 +1,19 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
+<h2>Version 2.0.0.45</h2>
+<ul>
+<li>
+New feature to generate summary run down spreadsheet for multiple stints.  This spreadsheet is an Excel spreadsheet but you can import this into Google Sheets as well.  This will create a spreadsheet showing you: lap averages, fuel usage, tire information, and then a lap by lap run down.  It's up to you with what you do with the information.  I really think this is better as a practice tool because you get pretty consistent lap times vs race, but this allows you to slice and dice it however you want.  There is a couple of new options under Options/Stint Analyzer Configuration.  This allows you to customize the title at the top of the spreadsheet.  Also there is an option to allow after the creation of the spreadsheet to open the folder to make it quicker to go find.  
 
+<h3>**Also of note, from time to time you might want to clean out your Documents/StintAnalyzer Folder if you have AutoSave on.  The data tends to build up</h3>
+
+![image](https://user-images.githubusercontent.com/77160746/125172882-b9d97880-e181-11eb-8f92-30ce4e52fa75.png)
+</li>
+<li>
+Some bug fixes to try and catch different errors.  Thank you Matt for working with me on those. I owe you big.
+</li>
+</ul>
 <h2>Version 2.0.0.44</h2>
 <ul>
 <li>
