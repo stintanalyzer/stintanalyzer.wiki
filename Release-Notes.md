@@ -1,6 +1,15 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
+<h2>Version 2.0.0.46</h2>
+<ul>
+<li>
+Added the stint notes to the newly generated spreadsheet. If you add notes to a stint (right click on a stint and click add note or double click on a stint and click on the notes button to add notes.
+</li>
+<li>
+Some bug fixes around the relative information.  Calculating a lap down driver is still a little clunky but a lot better.
+</li>
+</ul>
 <h2>Version 2.0.0.45</h2>
 <ul>
 <li>
