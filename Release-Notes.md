@@ -1,6 +1,12 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
+<h2>Version 2.0.0.47</h2>
+<ul>
+<li>
+Fixed an issue with importing laps to a driver that wasn't in the current session
+</li>
+</ul>
 <h2>Version 2.0.0.46</h2>
 <ul>
 <li>
