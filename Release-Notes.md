@@ -1,6 +1,38 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
+<h2>Version 2.0.0.49</h2>
+
+This might be the last update for a bit (I've said that before), I devoted a lot of time to this app and feel like it's at a pretty decent spot.  Not saying I'm quitting working on it, just that it's at the point that I wanted it at.  
+
+Thank you to those who have donated to this project.  Thank you to Ashton Crowder for running Stint Analyzer on the side of his car.  Thank you to the guys at Crixus who have inspired some of the features you see and help with some of the bugs. 
+
+I hope all the frequent updates didn't get on everyone's nerves but wanted to make sure you had the latest and greatest.  
+<ul>
+<li>
+Fixed an issue at place like Michigan where you start on pit road and the first lap was not counting.
+</li>
+</ul>
+<h2>Version 2.0.0.48</h2>
+<ul>
+<li>
+Trying to add region support, so for example, if you live in a country that might decide to put lap times as 30,123 vs 30.123 you can override the region.  So if you are in Italy for example you can override it to be English(United States). This will change your numbers to be formatted in the United States Format.  
+
+![image](https://user-images.githubusercontent.com/77160746/130299440-681da6b2-d952-4f96-8135-f4b603c0a74a.png)
+
+</li>
+<li>
+Made a change to the Generate Spreadsheet option to treat numbers as number instead of strings.  This might also help teams transferring data from one country to another.
+</li>
+<li>
+Bug fix to hopefully capture tire data at the end of the race when you exit the car.
+</li>
+<li>
+Bug fix to try and fix it not adding new laps when watching a replay and advancing through the laps.
+</li>
+**Known bug at a place like Michigan were the cars grid on pit road and cross the start finish line it's not counting the first lap.  I haven't found a fix for this yet. **
+</ul>
+
 <h2>Version 2.0.0.47</h2>
 <ul>
 <li>
