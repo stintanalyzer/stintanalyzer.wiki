@@ -9,6 +9,8 @@ When watching a replay no more Discord messages should be sent.
 <li>
 Re-arranged the Stint Summary Screen to have Tabs.  I have always hated this screen layout because it has so much information on the screen at once.  
 
+![image](https://user-images.githubusercontent.com/77160746/137037239-748a1311-2e82-4457-a050-4c922461dc0a.png)
+
 </li>
 </ul>
 
