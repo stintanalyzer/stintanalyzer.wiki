@@ -1,6 +1,19 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
+<h2>Version 2.0.0.50</h2>
+<ul>
+<li>
+When watching a replay no more Discord messages should be sent.
+</li>
+<li>
+Re-arranged the Stint Summary Screen to have Tabs.  I have always hated this screen layout because it has so much information on the screen at once.  
+
+</li>
+</ul>
+
+
+<h1>Release Notes</h1>
 <h2>Version 2.0.0.49</h2>
 
 This might be the last update for a bit (I've said that before), I devoted a lot of time to this app and feel like it's at a pretty decent spot.  Not saying I'm quitting working on it, just that it's at the point that I wanted it at.  
