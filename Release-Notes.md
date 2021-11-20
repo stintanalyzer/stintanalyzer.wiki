@@ -9,7 +9,7 @@ Fixed an issue with the Setup Comparison Screen not showing Right Side Temps.
 <li>
 Added a warning on the File/Open and Clear Data buttons to warn you that the current data would be lost if continuing to give you a change to save the data.  
 </li>
-<br>
+</ul>
 <h2>Version 2.0.0.50</h2>
 <ul>
 <li>
