@@ -1,6 +1,15 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
+<h2>Version 2.0.0.51</h2>
+<ul>
+<li>
+Fixed an issue with the Setup Comparison Screen not showing Right Side Temps.
+</li>
+<li>
+Added a warning on the File/Open and Clear Data buttons to warn you that the current data would be lost if continuing to give you a change to save the data.  
+</li>
+<br>
 <h2>Version 2.0.0.50</h2>
 <ul>
 <li>
@@ -14,8 +23,6 @@ Re-arranged the Stint Summary Screen to have Tabs.  I have always hated this scr
 </li>
 </ul>
 
-
-<h1>Release Notes</h1>
 <h2>Version 2.0.0.49</h2>
 
 This might be the last update for a bit (I've said that before), I devoted a lot of time to this app and feel like it's at a pretty decent spot.  Not saying I'm quitting working on it, just that it's at the point that I wanted it at.  
