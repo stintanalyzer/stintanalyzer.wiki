@@ -1,6 +1,20 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
+<h2>Version 2.0.0.52</h2>
+Sorry for putting out two releases so close together, but had some time this weekend and since I did the Generate Spreadsheet option, I wanted to convert the CSV option to do a native Excel document for ease of use.  You still have the option to save as CSV but Excel is the default. Not even sure how many people use these features.
+<ul>
+<li>
+Changed the option for Export to CSV to Export Selected and it will now default to an Excel Workbook but you can still change the file type to CSV.  Also change the Generate Spreadsheet button to say Generate Timing Workbook.  
+</li>
+<li>
+Some small changes to the Discord setup screen, mostly around changing to a new Discord server
+</li>
+<li>
+A few other small tweaks.
+</li>
+</ul>
+
 <h2>Version 2.0.0.51</h2>
 <ul>
 <li>
