@@ -21,7 +21,10 @@ Rearranged information on the Stint Analyzer Configuration Screen.
 </li>
 <li>
 Google Sheets integration - you now have the ability to have live lapdata published to Google Sheets for yourself as you are running.  This will allow a spotter to monitor your laptimes, fuel usage, and tire data.  To learn more please watch this YouTube video for setup and implementation.
-<a href="http://youtu.be/inf3ihBwtgM"><h3>YouTube Video explaining SA Google Sheet Setup</h3></a><br>
+<br>
+<br>
+<a href="http://youtu.be/inf3ihBwtgM">YouTube Video explaining SA Google Sheet Setup</a><br>
+
 </li>
 </ul>
 
