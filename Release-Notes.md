@@ -2,6 +2,30 @@ Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
 
+<h2>Version 2.0.0.54</h2>
+<ul>
+<li>
+Fixed a bug in the overlay that showed the last pit stop of any driver and not yourself.
+</li>
+<li>
+Added Required and Optional Repair times to the overlay.  Had to increase the size of the overlay so you might need to adjust
+</li>
+<li>
+Discord updates will now show laptimes in minutes if selected minutes for display
+</li>
+<li>
+Fixed spelling issue with Discord Friend Finish message.
+</li>
+<li>
+Rearranged information on the Stint Analyzer Configuration Screen. 
+</li>
+<li>
+Google Sheets integration - you now have the ability to have live lapdata published to Google Sheets for yourself as you are running.  This will allow a spotter to monitor your laptimes, fuel usage, and tire data.  To learn more please watch this YouTube video for setup and implementation.
+<a href="http://youtu.be/inf3ihBwtgM"><h3>YouTube Video explaining SA Google Sheet Setup</h3></a><br>
+</li>
+</ul>
+
+
 <h2>Version 2.0.0.53</h2>
 <ul>
 <li>
