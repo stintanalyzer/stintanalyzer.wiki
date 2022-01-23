@@ -2,6 +2,29 @@ Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
 
+<h2>Version 2.0.0.55</h2>
+<ul>
+<li>
+Updated the user interface.  
+<br>
+<br>
+<a href="https://youtu.be/4HyT0nvnwD4">YouTube Video explaining User Interface Changes</a><br>
+<br>
+</li>
+<li>
+Added YouTube channel Stint Analyzer Playlist to the help menu
+<br>
+<br>
+<a href="https://youtube.com/playlist?list=PLLpAgIryinSo6AfwFo7t95zvPNx-0ZTw9">YouTube Stint Analyzer Playlist</a><br><br>
+</li>
+<li>
+Added SA Facebook Page to the help menu
+<br>
+<br>
+<a href="https://www.facebook.com/groups/440748074385914">Facebook Page</a><br><br>
+</li>
+</ul>
+
 <h2>Version 2.0.0.54</h2>
 <ul>
 <li>
