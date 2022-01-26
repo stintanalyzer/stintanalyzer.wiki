@@ -1,7 +1,16 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 
 <h1>Release Notes</h1>
-
+<h2>Version 2.0.0.57</h2>
+<br>
+<ul>
+<li>
+Fixed an issue with Offline Test Sessions sometimes counting the outlap.
+</li>
+<li>
+Minor speed improvements
+</li>
+</ul>
 <h2>Version 2.0.0.56</h2>
 <br>
 <br>
