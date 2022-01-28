@@ -3,6 +3,7 @@ Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <h2>Version 2.0.0.58</h2>
 Sorry for the quick update.
 <br>
+<br>
 <ul>
 <li>
 Fixed a bug with the import laps not working correctly
