@@ -8,6 +8,7 @@ Sorry for the quick update.
 Fixed a bug with the import laps not working correctly
 </li>
 <li>
+</ul>
 <h2>Version 2.0.0.57</h2>
 <br>
 <ul>
