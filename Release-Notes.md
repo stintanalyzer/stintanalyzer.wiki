@@ -1,4 +1,23 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
+<h2>Version 2.0.0.59</h2>
+<ul>
+<li>
+Added the ability to create an Optimized Stint.  How it works.  Select multiple stints and click the stop watch.  This will take all the selected stints and pick the best lap times to make an optimized stint.  If you select multiple drivers it will create an Optimized Stint for each driver.  An Optimized Stint will be designated with an Asterisk beside the driver name.  See image below
+
+![image](https://user-images.githubusercontent.com/77160746/154186160-0d5a4f9e-f2c7-451a-b8d6-b65b280fd3c9.png)
+
+</li>
+<li>
+The ability to remove a lap from the Stint Summary screen.  Double click on a Stint to go to the Stint Summary screen and then right click on the lap you want to remove and select Remove Lap  You can also restore removed laps by right clicking and select Restore All Laps.
+
+![image](https://user-images.githubusercontent.com/77160746/154186564-0720fd8b-19e0-4215-906e-8380361cfdee.png)
+
+</li>
+
+<li>
+Fix an issue at tracks like Knockhill where you can start from the garage in an offline session.  SA would not recognize that a new Stint would start when you would reset to the pit stall since it put you in the garage area.  If it's an Offline Session and you are on pit road and your speed is < 2mph it will start a new stint.   
+</li>
+</ul>
 
 <h2>Version 2.0.0.58</h2>
 Sorry for the quick update.
