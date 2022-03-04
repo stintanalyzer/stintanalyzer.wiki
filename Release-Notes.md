@@ -1,4 +1,18 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
+<h2>Version 2.0.0.60</h2>
+<ul>
+<li>
+Updated the Tire Comparison Screen with a new layout.  I have never liked this screen and I still don't like this screen but maybe it's a little better.  Under Options/Stint Analyzer Configuration/Misc Options you can select which layout you would like to use.  Check the checkbox to default to the Vertical Layout, uncheck the checkbox to select The Horizontal Layout (current layout).  It defaults to the Horizontal Layout.  You can also toggle the view you want on the Tire Comparison Screen to switch between the views.
+
+![image](https://user-images.githubusercontent.com/77160746/156684632-c0bc6c86-6143-4f22-9255-315eeedb7e17.png)
+
+The new layout looks like this.
+
+![image](https://user-images.githubusercontent.com/77160746/156684813-98d2a7ea-9a6a-4880-91e5-ee4bdeded9b5.png)
+
+</li>
+</ul>
+
 <h2>Version 2.0.0.59</h2>
 <ul>
 <li>
