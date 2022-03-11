@@ -26,7 +26,7 @@ Add friends serve two purposes, it will sort your friends to the top of the list
 There are a couple of ways.  You can export the data to CSV format and open in both Excel and Google Sheets. Also you can double click on a Stint and go to the Stint Summary and highlight the lap times and press Ctrl-C to copy and Ctrl-V to paste into the spreadsheet software.
 
 **Does any of the data get shared**<br>
-Only to the people you share with manually by giving them screen shots, CSV data files, or the session JSON file. In the future this might be a feature but users would be able to Opt In or Out of using this feature.  The only call to the internet for this software is Discord Messaging and to check if a new version is available.
+Only to the people you share with manually by giving them screen shots, CSV data files, or the session JSON file. In the future this might be a feature but users would be able to Opt In or Out of using this feature.  The only call to the internet for this software is Discord Messaging, Google Sheets Integration and to check if a new version is available.
 
 **The lap grid is cluttered can I do something about that**<br>
 Under options you have several things you can do.  You can select show only my stints, show only current stints, or show only current stints in a race session.  
