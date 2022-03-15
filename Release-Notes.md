@@ -1,4 +1,23 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
+<h2>Version 2.0.0.61</h2>
+<ul>
+<li>
+Added the ability to re-arrange the order and resize any of the data grid columns.  SA will remember the resize and order of the columns when you start back up.  
+</li>
+<li>
+Under Options/Stint Analyzer Configuration under the Misc Tab you can switch to what I call Classic UI.  This puts the normal windows border around the Stint Analyzer screen.  The reason for this is I had a user that drags the SA Screen to one side of his monitor to use Split Screen mode in Windows.  
+</li>
+<li>
+Under Options/Stint Analyzer Configuration there is a new option to Speak Lap Averages.  This will tell you the lap average when the number of laps for a bucket is reached.
+</li>
+<li>
+Fixed an issue when sorting the lap averages on the main grid
+</li>
+<li>
+Other minor bug fixes
+</li>
+</ul>
+
 <h2>Version 2.0.0.60</h2>
 <ul>
 <li>
