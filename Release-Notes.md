@@ -1,4 +1,10 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
+<h2>Version 2.0.0.62</h2>
+<ul>
+<li>
+Sorry for the quick turn around but found a bug in saving the grid sizes and order if it was a new user who had never used SA.  This hopefully is fixed.
+</li>
+</ul>
 <h2>Version 2.0.0.61</h2>
 <ul>
 <li>
