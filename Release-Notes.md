@@ -1,4 +1,35 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
+<br>
+<h2>Version 2.1.0.0</h2>
+This was a big enough change I decided to make this version 2.1.0.0.  Please if you have issues let me know. I've been testing this and had several others running test but it's hard to account for everyone's situations.  Please watch the videos below for more information on the new features.
+<br><br>
+<ul>
+<li>
+You can now view the main grid in a browser - meaning on another computer on your network, tablet, phone, or tv with a web browser. YouTube video on how to set this up can be found here: <a href="https://youtu.be/X_YUGZoPoWo">https://youtu.be/X_YUGZoPoWo</a><br>
+</li>
+<li>
+Session Events - now SA will record events that happen through out the session. This will allow you to jump to this section in the replay by double clicking on an event. Events that are currently being recorded are each time a flag is displayed, when you receive an incident > 0, when you pit and when you start a new stint.  Watch the video here: <a href="https://youtu.be/Cluww2xbEuI">https://youtu.be/Cluww2xbEuI</a><br>
+</li>
+<li>
+Some memory/speed improvements.
+</li>
+<br>
+<b>Improvements to the overlays</b>
+<li>
+They can now be resized.  To resize a overlay unlock it first and then find the edge of the overlay and resize and move around. More information has been added to the race overlay and adjusted some so this might require you to resize it.
+</li>
+<li>
+Added more information to the race overlay - C=Cautions, CL=Caution Laps, I=Incidents.  Add number of stops remaining.
+</li>
+<li>
+Improved fuel usage some. I am a little conservative of fuel usage but always err on the side of caution
+</li>
+<li>
+Improved the estimated number of laps on timed races.  When in a race the number of laps in based off the leader when in practice/offline it is based off your average laps.
+</li>
+</ul>
+
+
 <h2>Version 2.0.0.62</h2>
 <ul>
 <li>
