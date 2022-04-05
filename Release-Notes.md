@@ -1,5 +1,11 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.1.0.1</h2>
+<ul>
+<li>
+Fixed a issue with the race overlay not incrementing caution laps
+</li>
+</ul>
 <h2>Version 2.1.0.0</h2>
 This was a big enough change I decided to make this version 2.1.0.0.  Please if you have issues let me know. I've been testing this and had several others running test but it's hard to account for everyone's situations.  Please watch the videos below for more information on the new features.
 <br><br>
