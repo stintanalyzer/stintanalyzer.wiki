@@ -1,5 +1,11 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.1.0.2</h2>
+<ul>
+<li>
+On the Discord Setup screen you can click the show/hide Bot ClientId and Bot Token. Discord recently hid the Bot Token so if you did not keep a copy somewhere you have to reset the token.
+</li>
+</ul>
 <h2>Version 2.1.0.1</h2>
 <ul>
 <li>
