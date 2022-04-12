@@ -1,5 +1,11 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.1.0.3</h2>
+<ul>
+<li>
+Fixed a issue with text to speech saying each session events.  This is something I put in for debugging purposes and forgot to take it out.  Sorry about that.
+</li>
+</ul>
 <h2>Version 2.1.0.2</h2>
 <ul>
 <li>
