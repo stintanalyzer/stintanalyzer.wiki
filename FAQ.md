@@ -50,7 +50,8 @@ If a driver leaves the team and you want the messages from this team member to s
 **Sound volume for SA loud/quiet or select another sound device**<br>
 With Stint Analyzer open, on the taskbar right click on your sound speaker and select Open Sound Settings.  To down to the bottom where it says Advanced sound options and click App Volume and Device Preferences.  Scroll down until you find Stint Analyzer.  Here you can adjust the volume and which device the sounds play on.
   
-**I am getting a error similar to the one below when starting Stint Analyzer. **
-System.Configuration.ConfigurationErrorsException: '.', hexadecimal value 0x00, is an invalid character. Line 12, position 1. (**C:\Users\<username>\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\2.2.0.0\user.config** line 12)
-This means that your configuration file is corrupt. Delete the file listed in the error message. On your PC the directory structure will be different. 
+**I am getting a error similar to the one below when starting Stint Analyzer.**<br>
+`System.Configuration.ConfigurationErrorsException: '.', hexadecimal value 0x00, is an invalid character. Line 12, position 1. (**C:\Users\<username>\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\2.2.0.0\user.config** line 12)`
+<br><br>
+This means that your configuration file is corrupt. Delete the file listed in the error message. On your PC the directory structure will be different than the one below so make sure and go to the one listed and Delete the user.config file. 
 **C:\Users\<username>\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\2.2.0.0\user.config**
