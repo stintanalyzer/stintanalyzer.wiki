@@ -56,5 +56,5 @@ With Stint Analyzer open, on the taskbar right click on your sound speaker and s
 This means that your configuration file is corrupt. Delete the file listed in the error message. On your PC the directory structure will be different than the one below so make sure and go to the one listed and Delete the user.config file. <br>
 `C:\Users\<username>\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\x.x.x.x\user.config`
 
-**How do I use a custom Discord emoji**
+**How do I use a custom Discord emoji**<br>
 You need the emoji Id.  To get the emoji Id, in the message box type \:emoji_shortcut: and it will return the id that will look something like <:emoji_shortcut:999999999>. The short cut can be gotten by clicking on the emoji button and then hovering over the emoji.  At the bottom it will display the shortcut name.  
