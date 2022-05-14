@@ -1,5 +1,15 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.1.0.4</h2>
+
+First off I apologize for not getting this out sooner.  Some international users were experiencing SA not recording laps.  Thanks to Mike for notifying me of this and helping me work through the issues.  Hopefully this fixes it for all.
+
+Reason for the delay is I have been working on a new version that I feel has some cool features but needs to more testing.  It's kind of hard to juggle different releases at a time.  
+<ul>
+<li>
+Fix for some international users having issues.  If you are experiencing SA only recording 3 or 4 laps this will hopefully fix it for you.
+</li>
+</ul>
 <h2>Version 2.1.0.3</h2>
 <ul>
 <li>
