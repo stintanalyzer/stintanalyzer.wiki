@@ -1,5 +1,66 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.0.0</h2>
+
+**First off, if you have problems with this version please let me know.  You can always down-grade back to 2.1.0.4.**
+
+I've had several people testing this for a couple of weeks now, but you never know what problems might arise until you release it to the public. 
+
+Another big release and milestone for Stint Analyzer.  Stint Analyzer will now save every session into a Database Table located on your local computer in Documents/StintAnalyzer/Database.  This will allow you to load past sessions easier and also allow for automatic loading data when viewing a replay.  This will allow you to use the Session Events from a past session as well and go through those as well.  If you have a replay of a official race session with SA up and it recorded the race as you advance from warm-up to qualifying, to race it will pull up each session automatically.  
+
+**Note: I am not saving AI Sessions.  The reason is I have no way of uniquely identifying each AI session since the SessionId is 0 for all AI races.**
+
+To accommodate this new feature a few things were changed.  From the File menu you now have Open Session which will Open a new grid and show you the last 30 days of SA data and allow you to double click on it to open a session from the Database.  You can change the data range if needed from this grid screen.
+
+Also new on the File Menu is Import Session.  This will Import a session from a saved JSON file.  
+And File Menu / Export Session which will save as a JSON file.
+
+I have always tried to keep everything as backwards compatible as possible.  There could be some anomalies with opening older data. 
+<ul>
+<li>
+All sessions are saved to a database now.  To open a previous session that has been ran with version 2.2.0.0 or later, click File/Open Session to see a list of sessions that have been saved to the database. This will default to the last 30 days to try and help with speed of loading the data.  You can change the data at the top of the form.  From the Open Sessions screen, you can double click on a session to open the session.  You also have the option of placing a check mark in a session and clicking the trash can icon to delete one or multiple sessions.  You can also right click on a single session and delete it.  
+
+**Note: Open Session and Import Session will be disabled while iRacing is running. You can still import laps while iRacing is running, but not Open/Import a session.**
+
+</li>
+<li>
+File Menu, Import/Export Sessions - Import Sessions will import a previous saved JSON session.  When you import this session it will be saved to the Database.  Export Sessions will save a session to JSON.  
+</li>
+<li>
+If watching a replay as you advance through the different session types (Warm-up, Qualifying, Race) SA will load the correct data.
+</li>
+<li>
+Session Events is it's own window now so you can minimize the main SA screen while looking at the Session Events.
+</li>
+<li>
+Under Options Stint Analyzer Configuration you can now set the minimum number of laps a driver must complete before displaying on the grid.  0 means show all laps. This will help keep those 1 lap heros off the grid and less cluttered. This will only be during practice sessions and open qualifying sessions.  
+</li>
+<li>
+Auto Save has been changed to Auto Export.  Since all data is being stored to a Database, Auto Save took on new meaning.  Auto Export will export the data to JSON automatically when the session changes and the application closes.  This is to help those that share their data between teammates.  If you previous had Auto Save enabled Auto Export will be enabled as well.  Also improved the saving of the data to only save if a lap had been ran to try and reduce the number of files being created.  Remember from time to time you might want to clean-up your Documents/StintAnalyzer.
+</li>
+<li>
+New Advertisements are displayed at the top of the screen.  Currently the ads are for community influencers that provide free information.  If you click on the ad it will take you to either their website/discord. 
+</li>
+<li>
+Added Strength of field is displayed at the bottom of the main grid
+</li>
+<li>
+Added SessionId/SubSessionId at the bottom of the main grid, you can click on this SessionId after a session has completed and open the iRacing Results Web Page.
+</li>
+<li>
+Changed some colors around on the race overlay to help a color blind friend out.  
+</li>
+<li>
+Driver Profile - Right Click on any driver in the grid and and select Driver Profile and be taken to the iRacing Member Profile Web Page. Thanks Carl
+</li>
+<li>
+Found some issues with international version of Windows.  Hopefully these are fixed.  Thanks Mike
+</li>
+<li>
+Under Options Stint Analyzer Configuration under the Misc tab there is a new option called Debug Mode. If you are having issues you can enable this and if the application is getting some type of error it will display an error message box with an error code.  This is only in a few places in the application that seem to have problems.  Only run this is for some reason it's not logging laps.
+</li>
+</ul>
+
 <h2>Version 2.1.0.4</h2>
 
 First off I apologize for not getting this out sooner.  Some international users were experiencing SA not recording laps.  Thanks to Mike for notifying me of this and helping me work through the issues.  Hopefully this fixes it for all.
