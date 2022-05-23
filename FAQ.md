@@ -58,3 +58,9 @@ This means that your configuration file is corrupt. Delete the file listed in th
 
 **How do I use a custom Discord emoji**<br>
 You need the emoji Id.  To get the emoji Id, in the message box type \:emoji_shortcut: and it will return the id that will look something like <:emoji_shortcut:999999999>. The short cut can be gotten by clicking on the emoji button and then hovering over the emoji.  At the bottom it will display the shortcut name.  
+
+**I use Windows DPI Scaling (zoom) and the application fonts are too big what can I do**<br>
+Right click on the Stint Analyzer Icon and click properties.  Click Change high DPI Settings.  The check the 2 checkboxes in the screen shot.
+![image](https://user-images.githubusercontent.com/77160746/169743131-e56d0a27-e7bf-4dc3-91d5-e25c29f36f17.png)
+
+
