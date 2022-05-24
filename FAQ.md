@@ -48,7 +48,7 @@ If you blank out the message, it will not send a message.  You can customize the
 If a driver leaves the team and you want the messages from this team member to stop, you will need to regenerate the Bot Token. Go to **https://discord.com/developers/applications/** and go to the Bot tab and under token click Regenerate.  Then you will need to copy this new Token and paste it into the SA Discord Setup Bot Token Field.  
 
 **Sound volume for SA loud/quiet or select another sound device**<br>
-With Stint Analyzer open, on the taskbar right click on your sound speaker and select Open Sound Settings.  To down to the bottom where it says Advanced sound options and click App Volume and Device Preferences.  Scroll down until you find Stint Analyzer.  Here you can adjust the volume and which device the sounds play on.
+With Stint Analyzer open, on the taskbar right click on your sound speaker and select Open Sound Settings. Go down to the bottom where it says Advanced sound options and click App Volume and Device Preferences. Scroll down until you find Stint Analyzer. Here you can adjust the volume and which device the sounds play on. You might have to go into Stint Analyzer Configuration and click the Test Sound button at the top to make it show up because windows might want it to play a sound before it will pick it up. 
   
 **I am getting an error similar to the one below when starting Stint Analyzer.**<br>
 `System.Configuration.ConfigurationErrorsException: '.', hexadecimal value 0x00, is an invalid character. Line 12, position 1. (C:\Users\< username >\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\2.2.0.0\user.config** line 12)`
