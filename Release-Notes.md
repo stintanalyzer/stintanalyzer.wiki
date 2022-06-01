@@ -1,5 +1,48 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.0.2</h2>
+
+I've been chasing a bug with discord messages getting stuck in a loop and spamming the discord server. I still haven't been able to reproduce this bug. I don't know if it's fixed but tried to put in some precautions.  Also added a new Trace Mode in the Options SA Configuration to enable Trace Mode.  This will put our a log file to maybe help me figure out if it happens to you.  Only enable this is the Discord Messages seem to get in a loop with you and you want to help me diagnosis it.  I've tried everything I can think of to reproduce it and just haven't been able to come up with a rhyme or reason that it's happening. The log file will be placed in Documents/StintAnalyzer/Logs.  
+<ul>
+<li>
+Added a new spotter mode. If you click the binoculars icon at the top, while in a session, this icon will turn green enabling spotter mode.  What this does is allow you to double click on a driver in the grid and the camera will automatically jump to that driver.  Clicking the binoculars again will change the color back to black meaning spotter mode is disabled.  If you need to see the stint summary screen while in spotter mode you can now right click on the stint and click View Stint.  
+
+![image](https://user-images.githubusercontent.com/77160746/170885610-087fc06b-3ce3-40e8-a3a4-faa2cc13e8e6.png)
+
+</li>
+<li>
+Fixed a bug when car numbers that start with 0 (ie 001) for example.  This affected the Session Events and switching the cameras to a driver. 
+</li>
+</ul>
+<h2>Version 2.2.0.1</h2>
+<b>As always if you have problems let me know, I try to help as much as I can.  With the summer months coming, I will have a little less time and not as responsive. The easiest way to ask a question is the Facebook Group. Then others might can jump in and help</b>
+<a href="https://www.facebook.com/groups/440748074385914">https://www.facebook.com/groups/440748074385914</a>
+<br><br>
+<ul>
+<li>
+Updated to the .NET Framework 4.7.2. If your computer is up to date this should already be on your system. If not you can download it from Microsoft at the following link: <a href="https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472">https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472</a>
+</li>
+<li>
+Updating to 4.7.2 should help with anyone using Windows DPI scaling (Windows zoom).  Also tweaked the app to try and make it more user friendly when using custom scaling settings.
+</li>
+<li>
+Made a few changes to Discord Upload attachments. Although the Discord Bot has access to view all categories, it was listing the channels it dind't have access to.  Although it could not send attachment to these channels because it wasn't authorized. Changed this to only show Channels it has access to when sending an attachment.
+</li>
+<li>
+Added a missing image file in the setup program that is used to test attachment uploads to the discord server
+</li>
+<li>
+Added the option to allow you to change the sound device that the Text To Speech is going to. For to Options/Stint Analyzer Configuration/Sound Option.  Select the device and click save.  Then you can come back to this screen and hit the speaker button at the top to test.  You must save the setting before you can test. 
+
+![image](https://user-images.githubusercontent.com/77160746/170796024-17c60c9a-2d2b-4a0b-a7f8-5a593f192ae6.png)
+</li>
+<li>
+Added a new graph when comparing stints.  Fastest to Slowest.  This sorts the drivers laptimes from fastest to slowest and not by lap. 
+</li>
+<li>
+Found a instance where the session might get stuck thinking it's a timed session. This is an attempt to fix that but not really sure what the cause is that is making that happen.
+</li>
+</ul>
 <h2>Version 2.2.0.0</h2>
 
 **First off, if you have problems with this version please let me know.  You can always down-grade back to 2.1.0.4.**
