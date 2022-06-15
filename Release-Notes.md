@@ -1,5 +1,12 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.0.3</h2>
+
+<ul>
+<li>
+Fixed a issue with driver names that have an apostrophe in them like O'Hara.  Hopefully there are no other special characters that might be causing issues. This was related to storing the session data into the Database.  
+</li>
+</ul>
 <h2>Version 2.2.0.2</h2>
 
 I've been chasing a bug with discord messages getting stuck in a loop and spamming the discord server. I still haven't been able to reproduce this bug. I don't know if it's fixed but tried to put in some precautions.  Also added a new Trace Mode in the Options SA Configuration to enable Trace Mode.  This will put our a log file to maybe help me figure out if it happens to you.  Only enable this is the Discord Messages seem to get in a loop with you and you want to help me diagnosis it.  I've tried everything I can think of to reproduce it and just haven't been able to come up with a rhyme or reason that it's happening. The log file will be placed in Documents/StintAnalyzer/Logs.  
