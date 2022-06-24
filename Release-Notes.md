@@ -1,7 +1,15 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
-<h2>Version 2.2.0.3</h2>
+<h2>Version 2.2.0.4</h2>
+<ul>
+<li>
+Added a new wind indicator on the race overlay. This can be turned off in the Options/Stint Analyzer Configuration/Overlay Tab. The default is On.  
 
+![image](https://user-images.githubusercontent.com/77160746/175593074-e5c7935e-13e1-493f-826f-145d6fa60719.png)
+</li>
+</ul>
+
+<h2>Version 2.2.0.3</h2>
 <ul>
 <li>
 Fixed a issue with driver names that have an apostrophe in them like O'Hara.  Hopefully there are no other special characters that might be causing issues. This was related to storing the session data into the Database.  
