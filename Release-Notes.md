@@ -1,5 +1,15 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.0.5</h2>
+Couple of bug fixes
+<ul>
+<li>
+Wind indicator in some cases was wrong, I believe this is fixed now.
+</li>
+<li>
+Max Fuel Level was not being calculated correctly when using less than 100%
+</li>
+</ul>
 <h2>Version 2.2.0.4</h2>
 <ul>
 <li>
