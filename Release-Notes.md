@@ -1,5 +1,16 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.0.6</h2>
+Sorry for the quick releases but finding some small bugs here and there and don't want it to interfere with anyone's racing.
+<ul>
+<li>
+Fixed a issue with the Running Lap Average not calculating correctly during a live event. 
+</li>
+<li>
+Fixed a issue that could cause the program to display a error under certain conditions.
+</li>
+</ul>
+
 <h2>Version 2.2.0.5</h2>
 Couple of bug fixes
 <ul>
