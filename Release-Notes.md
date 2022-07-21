@@ -1,5 +1,14 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.0.8</h2>
+<ul>
+<li>
+Added an option under Stint Analyzer Configuration/Overlay Settings to flip the wind indicator direction so it shows the wind pointed towards the car
+</li>
+<li>
+When exporting/auto exporting a session, it will now save the file as a .stint file instead of a .json file. This file is still a .json file but just named .stint. This will allow you to double click on a .stint file and auto open Stint Analyzer with the data for that session file.
+</li>
+</ul>
 <h2>Version 2.2.0.6</h2>
 Sorry for the quick releases but finding some small bugs here and there and don't want it to interfere with anyone's racing.
 <ul>
