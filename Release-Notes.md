@@ -1,5 +1,15 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.0.9</h2>
+Sorry hate putting out a quick release but it's probably better to just put it out and let the ones that haven't upgrade to get this version.
+<ul>
+<li>
+Added an option under Stint Analyzer Configuration/Overlay Settings turn on/off a off-track indicator. What this does is when iRacing detects an off-track the racing overlay will turn red. This does not mean you will automatically get a 1x.  iRacing allows you to be off-track for a fraction of a second before it counts it as an incident. Also if you are off-track iRacing gives you time to get back on the track.  But after seeing the Spa mess I thought it would be interesting to know where the limits of the track are.  
+</li>
+<li>
+Fixed a issue with users running windows scaling (zoom).
+</li>
+</ul>
 <h2>Version 2.2.0.8</h2>
 <ul>
 <li>
