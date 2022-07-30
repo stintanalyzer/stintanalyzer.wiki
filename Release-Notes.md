@@ -1,5 +1,19 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.0.10</h2>
+<ul>
+<li>
+Added an option under Stint Analyzer Configuration/Grid Options there is now an option to highlight other drivers current stints. The default is off on this.  
+  
+![image](https://user-images.githubusercontent.com/77160746/181925256-6436ed98-6aaf-456b-80c0-a94d9b3d9619.png)
+
+![image](https://user-images.githubusercontent.com/77160746/181925154-ad25b1b1-27de-4582-ae59-a53ce04599f0.png)
+</li>
+<li>
+Minor bug fixes
+</li>
+</ul>
+
 <h2>Version 2.2.0.9</h2>
 Sorry hate putting out a quick release but it's probably better to just put it out and let the ones that haven't upgrade to get this version.
 <ul>
