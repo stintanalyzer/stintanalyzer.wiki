@@ -1,6 +1,6 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
-<h2>Version 2.2.0.10</h2>
+<h2>Version 2.2.1.0</h2>
 <ul>
 <li>
 Added an option under Stint Analyzer Configuration/Grid Options there is now an option to highlight other drivers current stints. The default is off on this.  
