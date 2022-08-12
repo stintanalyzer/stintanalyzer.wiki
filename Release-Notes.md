@@ -1,5 +1,15 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.1.1</h2>
+<ul>
+<li>
+Added the ability to save a .STO (iRacing setup file) with each stint.  Watch the video for explanation. <a href="https://youtu.be/KEyIJyM378E">https://youtu.be/KEyIJyM378E</a>
+<br>
+</li>
+<li>
+Minor bug fixes
+</li>
+</ul>
 <h2>Version 2.2.1.0</h2>
 <ul>
 <li>
