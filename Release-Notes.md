@@ -1,5 +1,47 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.1.3</h2>
+<ul>
+<li>
+New Feature - Live Stint Comparison Overlay - This gives you the ability to set a stint as an active comparison stint.  The video below explains it.  But right click on a stint and go to Compare Stint / Set Compare Stint.  On the Overlay Options make sure and say Show Compare Overlay, Adjust it to where you want it and then lock it in.  This is covered in the video.  You can move the overlay around by dragging it.  Remember you can put it anywhere doesn't have to go over iRacing if you have 4 monitors for example you can move it to the 4th and run Full Screen Mode.  Start running laps and it will compare each lap you are running to the Compare Stint.  Once you have completed the same number of laps as the compare stint the comparison overlay will stop updating.  Also if someone is currently running you can compare to them while they are running as well.  You can even compare to someone that is running that has less laps than you but not sure how helpful that would be.  Please just watch the video and subscribe if you want more to see more videos and maybe some updated videos in the future.
+<br>
+<h2><a href="https://youtu.be/7iGbS6n7LUg">https://youtu.be/7iGbS6n7LUg</a></h2>
+</li>
+<li>
+Moved a lot of the options from the Options Menu to the Stint Analyzer Configuration Screen.  I've been wanting to do this for a while and now most options have moved to the SA Configuration Screen just because it will help in the future.  
+<br><br><b>The options that have moved.</b>
+<br><br>
+<ul>
+<li>
+Do Not Count Caution Laps - moved to the Grid Options Tab under Race Mode
+</li>
+<li>
+Show Lap Times in Minutes - moved to the Grid Options Tab under Grid Display Options
+</li>
+<li>
+Auto Export Session - moved to the Export Options Tab under Export Options
+</li>
+<li>
+Export Lap Times in Minutes - moved to the Export Options Tab under Export Options
+</li>
+<li>
+Speak New Stint - moved to the Sound Options Tab under Sounds Options
+</li>
+<li>
+Speak New Lap Average - moved to the Sound Options Tab under Sounds Options
+</li>
+<li>
+Speak Lap Average Time - same place just different order
+</li>
+<li>
+Play Sound on New Stint - moved to the Sound Options Tab under Sounds Options
+</li>
+<li>
+Play Sound on New Average - moved to the Sound Options Tab under Sounds Options
+</li>
+</li>
+</ul>
+</ul>
 <h2>Version 2.2.1.2</h2>
 <ul>
 <li>
