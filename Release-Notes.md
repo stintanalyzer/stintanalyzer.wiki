@@ -5,7 +5,7 @@ Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <li>
 New Feature - Live Stint Comparison Overlay - This gives you the ability to set a stint as an active comparison stint.  The video below explains it.  But right click on a stint and go to Compare Stint / Set Compare Stint.  On the Overlay Options make sure and say Show Compare Overlay, Adjust it to where you want it and then lock it in.  This is covered in the video.  You can move the overlay around by dragging it.  Remember you can put it anywhere doesn't have to go over iRacing if you have 4 monitors for example you can move it to the 4th and run Full Screen Mode.  Start running laps and it will compare each lap you are running to the Compare Stint.  Once you have completed the same number of laps as the compare stint the comparison overlay will stop updating.  Also if someone is currently running you can compare to them while they are running as well.  You can even compare to someone that is running that has less laps than you but not sure how helpful that would be.  Please just watch the video and subscribe if you want more to see more videos and maybe some updated videos in the future. This feature was suggested by Damiano de Gennaro
 <br>
-<h2><a href="https://youtu.be/7iGbS6n7LUg">https://youtu.be/7iGbS6n7LUg</a></h2>
+<h3><a href="https://youtu.be/7iGbS6n7LUg">https://youtu.be/7iGbS6n7LUg</a></h3>
 </li>
 <li>
 Moved a lot of the options from the Options Menu to the Stint Analyzer Configuration Screen.  I've been wanting to do this for a while and now most options have moved to the SA Configuration Screen just because it will help in the future.  
