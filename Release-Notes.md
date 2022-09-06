@@ -9,7 +9,7 @@ Added the ability to import a stint from the database.  Not sure why I missed th
 ![image](https://user-images.githubusercontent.com/77160746/188687313-40a02936-e6fe-44f5-825d-16eda7abfe74.png)
 </li>
 <li>
-Made some improvements to saving stints.  Trying not to say empty stints if no laps have been turned.
+Made some improvements to saving stints.  Trying not to save empty stints if no laps have been turned.
 </li>
 </ul>
 <h2>Version 2.2.1.3</h2>
