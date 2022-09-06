@@ -1,5 +1,17 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.1.4</h2>
+<ul>
+<li>
+Added the ability to import a stint from the database.  Not sure why I missed this when I implemented saving the sessions to a database.  Click File/Import Stints from Database will open the Sessions window and allow you to select a previous session and then double click that session and it will bring up a list of stints.  Also renamed the Import Laps to Import Stints from Stint File.  The Stint File would be either the .json file or .stint file in Documents/StintAnalyzer.  The functionality is the same just seemed like Import Stints made more sense.  
+
+
+![image](https://user-images.githubusercontent.com/77160746/188687313-40a02936-e6fe-44f5-825d-16eda7abfe74.png)
+</li>
+<li>
+Made some improvements to saving stints.  Trying not to say empty stints if no laps have been turned.
+</li>
+</ul>
 <h2>Version 2.2.1.3</h2>
 <ul>
 <li>
