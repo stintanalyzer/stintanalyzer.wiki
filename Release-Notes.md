@@ -1,5 +1,14 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.1.5</h2>
+<ul>
+<li>
+Added support for the new Porsche Misson.R Electric car.  The remaining fuel/battery should be calculated correctly now.  
+</li>
+<li>
+Minor bug fixes around importing stints.  
+</li>
+</ul>
 <h2>Version 2.2.1.4</h2>
 <ul>
 <li>
