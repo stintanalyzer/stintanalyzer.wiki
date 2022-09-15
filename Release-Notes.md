@@ -1,5 +1,26 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.1.6</h2>
+<ul>
+<li>
+<h2><b>Important Discord Change</font></b></h2>
+<br>
+Discord made a change and now requires the Server Id along with the Client Id and Token.  On the Discord Setup Screen I added a new field called Server Id.  Your Bot may still be working but this change needs to be made.  
+
+![image](https://user-images.githubusercontent.com/77160746/190282902-ac480d5c-32bd-45fb-aa92-5525a1973a3d.png)
+
+To get this Server Id first you need developer mode for your Discord User Profile enabled.
+
+To enable developer mode for your Discord User Profile click on the Gear Icon next to your name at the bottom left.
+![image](https://user-images.githubusercontent.com/77160746/190282296-91dbe7f9-f5bb-4093-8699-8e98c70ee7c6.png)
+
+Go to Advanced, and Turn On Developer Mode
+![image](https://user-images.githubusercontent.com/77160746/190282436-7b4ec724-8638-4c4c-8b81-28a402fbb3f7.png)
+
+Go back to the Discord Server and at the top left right click on the Server Name and a modal will open and let you copy the Server Id.  This will need to be pasted into the Discord Setup. 
+![image](https://user-images.githubusercontent.com/77160746/190282780-067b1a8a-2385-4f1f-9209-9eaf9208460c.png)
+</li>
+</ul>
 <h2>Version 2.2.1.5</h2>
 <ul>
 <li>
