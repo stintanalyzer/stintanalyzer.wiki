@@ -1,5 +1,43 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.1.7</h2>
+<ul>
+<li>
+Minor bug fixes
+</li>
+<li>
+New Discord Message Feature: Send a Stint Summary Discord Message at the end of each Stint in either a Practice or Race or Both.  This option is off by default.  In the Discord Setup Screen you can turn this feature on by click Auto Send Stint Summary.  You can select to only send during a Practice session or Race session or Both.  Also you can select the Minimum Number of Laps before a message is sent.  The minimum number of laps must be greater than 0.  I recommend at least the number of your first Bucket.  There is a new Discord message called Stint Summary Message.  This can be customized and will handle some special Stint Summary Placeholders listed below and in the documentation.  
+
+![image](https://user-images.githubusercontent.com/77160746/190839801-8206fccf-17e4-4e3c-bde6-be676d3a0b72.png)
+
+This is what the default message looks like and can be customized.
+![image](https://user-images.githubusercontent.com/77160746/190839737-1fad2c2c-242e-4434-8e92-b918312c6f70.png)
+
+You can also right click on a stint and manually upload it to discord if setup.  This will not check to see what type of session it is or the minimum number of laps.  
+
+![image](https://user-images.githubusercontent.com/77160746/190839856-c0c077fe-1395-4784-93af-a8862f746dc0.png)
+
+To keep the message formatted correctly use the Discord Mark-up for Formatted Text which is the grave accent symbol next to the 1 key on most keyboards (see screen shot below).  Place 3 ``` symbols at the beginning and end of your message.  This will help keep things spaced correctly and neat.  Remember if you do not want something sent like tire data just edit the message and remove it. 
+
+![image](https://user-images.githubusercontent.com/77160746/190840427-d7491c31-6a3c-48e6-80f1-eccaa2787255.png)
+
+![image](https://user-images.githubusercontent.com/77160746/190840260-82aa17bd-9d56-4f91-8905-649a02bc4bdf.png)
+
+![image](https://user-images.githubusercontent.com/77160746/190840346-1adea55f-b1a1-4a32-8b28-8cfb60974a16.png)
+
+
+<b>Stint Summary Only Discord Placeholders</b>
+{BUCKET#}  = Replace # with the Bucket Number you want   to send.  This will only work on the   string summary message.  Example   {BUCKET1} will show your lap average in bucket 1 {BUCKET2} will show your lap   average in {BUCKET2}.  The placeholder   will replaced with the heading of Bucket1 and the average lap time.  For example it would look like the   following:  3-Lap Avg    31.502.     There are 15 Buckets
+{STINT}   = Stint Number
+{STINT_FASTEST_LAP}   = Fastest Lap Number of the Stint
+{STINT_FASTEST_LAPTIME}   = Fastest Lap Time for the Stint
+{STINT_LAPS}   = Total number of laps for this stint
+{STINT_SLOWEST_LAP}   = Slowest Lap Number of the Stint
+{STINT_SLOWEST_LAPTIME}   = Slowest Lap Time for the Stint
+{STINT_TIRE_DATA}   = Listing of the tire temps/wear (temps on top wear on bottom)
+{STINT_TOTAL_TIME}   = Total Time of the Stint
+</li>
+</ul>
 <h2>Version 2.2.1.6</h2>
 <ul>
 <li>
