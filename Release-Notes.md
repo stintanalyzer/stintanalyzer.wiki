@@ -1,5 +1,16 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>Version 2.2.1.8</h2>
+
+From now on the setup program will just be named StintAnalyzer_Setup.exe.  This is to make it easier to whitelist the program from your virus scanners.  Also hopefully this will help whitelist it was other virus scanning software. 
+<ul>
+<li>
+Fixed an issue where if you ran the same exact lap time twice in a row it might not record that lap.
+</li>
+<li>
+Although I've been working on better fuel calculations I wasn't really comfortable in releasing that quiet yet.  I did add options to add additional fuel for timed races and fixed length races that will go in this release.  It's under SA Configurations and the Overlay tab.  This amount will be added to the overlay to give you extra fuel.  I believe right now my fuel calcs are pretty conservative.  I released a beta version to a few people and got mixed results so need more time to work on it.  But I wanted to get the above bug fixed.  I hope to start logging more information in the lap data that will help me show how to calculate the fuel usage more accurately in a future release.
+</li>
+</ul>
 <h2>Version 2.2.1.7</h2>
 <ul>
 <li>
