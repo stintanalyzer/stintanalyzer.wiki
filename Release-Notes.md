@@ -1,7 +1,13 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
-<h2>Version 2.2.1.8</h2>
+<h2>Version 2.2.1.9</h2>
+<ul>
+<li>
+Fixed a issue that I noticed in a hosted session where when the session moved from practice to qualify to warm-up to race that the grid did not clear correctly.
+</li>
+</ul>
 
+<h2>Version 2.2.1.8</h2>
 From now on the setup program will just be named StintAnalyzer_Setup.exe.  This is to make it easier to whitelist the program from your virus scanners.  Also hopefully this will help whitelist it was other virus scanning software. 
 <ul>
 <li>
