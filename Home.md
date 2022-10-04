@@ -1,8 +1,12 @@
 ## **[Download the Latest Release](http://github.com/stintanalyzer/stintanalyzer/releases/latest)**
 
-**iRacing Forum Post**: [https://members.iracing.com/jforum/posts/list/3788023.page](https://members.iracing.com/jforum/posts/list/3788023.page)
+**iRacing Forum Post**: [https://forums.iracing.com/discussion/18271/stint-analyzer-windows-app-to-analyze-your-lap-times-and-compare-against-others](https://forums.iracing.com/discussion/18271/stint-analyzer-windows-app-to-analyze-your-lap-times-and-compare-against-others)
 
 **Having issues?  Start here Stint Analyzer FAQ**: [https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
+
+Follow us on Twitter: [https://twitter.com/stintanalyzer](https://twitter.com/stintanalyzer) <br>
+Facebook: [https://www.facebook.com/groups/440748074385914](https://www.facebook.com/groups/440748074385914) <br>
+YouTube: [https://www.youtube.com/playlist?list=PLLpAgIryinSo6AfwFo7t95zvPNx-0ZTw9](https://www.youtube.com/playlist?list=PLLpAgIryinSo6AfwFo7t95zvPNx-0ZTw9)
 
 ### Thank you for taking a look at Stint Analyzer.  
 
