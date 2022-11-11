@@ -3,6 +3,9 @@ Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <h2>2.2.1.12</h2>
 <ul>
 <li>
+Maybe a fix for the setup name sometimes showing INVALID LOADTYPE.  
+</li>
+<li>
 Added a prompt to ask before closing the app.  This can be turned on in SA Configurations/Misc Options/User Interface.  This will ask you if you are sure you want to close SA before closing the app to keep you from accidently closing it.
 
 ![image](https://user-images.githubusercontent.com/77160746/198845976-a63a9c7d-9863-467e-a5cb-2273a77d729f.png)
