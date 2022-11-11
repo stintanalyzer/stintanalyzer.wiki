@@ -1,5 +1,43 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.12</h2>
+<ul>
+<li>
+Added a prompt to ask before closing the app.  This can be turned on in SA Configurations/Misc Options/User Interface.  This will ask you if you are sure you want to close SA before closing the app to keep you from accidently closing it.
+
+![image](https://user-images.githubusercontent.com/77160746/198845976-a63a9c7d-9863-467e-a5cb-2273a77d729f.png)
+
+![image](https://user-images.githubusercontent.com/77160746/198845994-1ccdbf83-2774-4614-80f8-ac722188a8ca.png)
+
+</li>
+</ul>
+
+<h2>Version 2.2.1.11</h2>
+<ul>
+<li>
+Fixed a sorting issue with the grid.
+</li>
+</ul>
+
+<h2>Version 2.2.1.10</h2>
+<ul>
+<li>
+Adjustments to fuel mileage.  New options under Options/SA Config/Overlay tab to add additional laps for fuel so you can cover those GWC. Please remember these values are used as reference only.  A lot of variables can come into play that can affect fuel mileage.  Always use your own judgement and risk vs reward when setting fuel.  Please let me know if you see any serious issues.  Timed races can be greatly affected by the leader.  If the leader speeds up the remaining laps can be affected.  If you lose the draft your fuel numbers will be affected.  So always error on the side of caution.  
+</li>
+<li>
+Record the telemetry marker as a session event called a bookmark.  In iRacing you can map a button or keyboard mapping to Mark Event in Telemetry.  If you use this mapping it will record an entry in session events so you can review later and jump to it in the replay.
+</li>
+<li>
+New Discord placeholder {TRACK_CONFIG_NAME} - to display the configuration
+</li>
+<li> 
+Brute force the stoppage of duplicate Discord Message being sent.  
+</li>
+<li>
+Added the ability to Export/Import Discord settings to a json file.  This does not save the messages but save the setup to allow you to easily switch between one discord server to another.  This is more useful to me as I test multiple servers and was having to key all the information in.  From the Discord Setup screen you can click File Import/Export to Import/Export the settings.  I am not looking to post to multiple Discord servers at once at this time or in the future.  
+</li>
+</ul>
+
 <h2>Version 2.2.1.9</h2>
 <ul>
 <li>
