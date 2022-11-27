@@ -1,5 +1,11 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.13</h2>
+<ul>
+<li>
+Fixed an error with clicking the header checkbox sometimes getting a error.  
+</li>
+</ul>
 <h2>2.2.1.12</h2>
 <ul>
 <li>
