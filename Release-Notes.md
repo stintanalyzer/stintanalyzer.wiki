@@ -1,5 +1,37 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.14</h2>
+
+**MERRY CHRISTMAS AND HAPPY NEW YEAR!**
+<ul>
+<li>
+Ability to select a specific class in a multi-class session.
+
+![image](https://user-images.githubusercontent.com/77160746/209228016-b2b9fd08-9bc8-433f-aa11-0b41d9f58bcc.png)
+
+</li>
+<li>
+Bug fix for Exporting to Excel that would not allow you to copy/paste the data to another workbook.
+</li>
+<li>
+Bug fix to try and capture errors when converting lap times from seconds to minutes.
+</li>
+<li>
+Added scroll bars to the stint summary screen to help those with smaller displays than 1920x1080.
+</li>
+<li>
+Various bug fixes
+</li>
+<li>
+I have an option for some live timing to the grid/overlay while in a race.  The Gap to the Leader and Gap to Driver Ahead is now calculated.  This will not match iRacing F3 screen exactly.  iRacing does not provide live gap information so therefore it has to be calculated.  iRacing also doesn't provide information about the other cars speeds only the distance and time so to calculate the gap this is all calculated on the fly.  This is why most apps have trouble showing true F3 relatives.  Some are better than others and I make no claims that mine is better than any other app out there.  I've tweaked it to about as accurate as I can get it so if you feel this isn't accurate enough please use the regular timing that the app currently does as this data is provided straight from iRacing.
+
+To turn it on go to SA Configuration/Grid Options. 
+
+![image](https://user-images.githubusercontent.com/77160746/209227957-28c9964f-8eae-45c2-bc40-ebed07c8a9c8.png)
+
+
+</li>
+</ul>
 <h2>2.2.1.13</h2>
 <ul>
 <li>
