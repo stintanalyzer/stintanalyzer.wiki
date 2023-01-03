@@ -1,11 +1,22 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.16</h2>
+I hate to put out quick releases like this but found some bugs that could affect things so feel like they need to be fixed as quick as possible.
+<ul>
+<li>
+Fixed some bugs around live timing that could occur.
+</li>
+<li>
+Added 2 new options for the race overlay.  You can display the Speed and RPM on the overlay.  It's optional and can be turned on in SA Config/Overlay Options.  
+</li>
+</ul>
 <h2>2.2.1.15</h2>
 <ul>
 <li>
 Fixed a bug around Class Positions not updating correctly.
 </li>
 </ul>
+
 <h2>2.2.1.14</h2>
 
 **MERRY CHRISTMAS AND HAPPY NEW YEAR!**
