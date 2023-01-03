@@ -1,5 +1,11 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.15</h2>
+<ul>
+<li>
+Fixed a bug around Class Positions not updating correctly.
+</li>
+</ul>
 <h2>2.2.1.14</h2>
 
 **MERRY CHRISTMAS AND HAPPY NEW YEAR!**
