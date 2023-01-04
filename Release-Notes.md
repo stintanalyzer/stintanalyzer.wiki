@@ -1,5 +1,12 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.17</h2>
+Ok I had a 4x, and found a issue with the live timing and discord messages.  I really, really hate putting out quick releases like this and I hope to take a break for a bit on updates.  
+<ul>
+<li>
+Fixed a issue with live timings and discord messages not being correct.
+</li>
+</ul>
 <h2>2.2.1.16</h2>
 I hate to put out quick releases like this but found some bugs that could affect things so feel like they need to be fixed as quick as possible.
 <ul>
