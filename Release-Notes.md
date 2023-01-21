@@ -1,5 +1,19 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.18<h2>
+
+Video talking about the new features in 2.2.1.18.  
+https://youtu.be/EgHa7bJCV2w
+
+<ul>
+<li>
+Added color coded drop down for multi-class
+</li>
+<li>
+Added the ability to create threads in Discord
+</li>
+</ul>
+
 <h2>2.2.1.17</h2>
 Ok I had a 4x, and found a issue with the live timing and discord messages.  I really, really hate putting out quick releases like this and I hope to take a break for a bit on updates.  
 <ul>
