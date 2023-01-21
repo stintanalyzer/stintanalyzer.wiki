@@ -7,6 +7,9 @@ https://youtu.be/EgHa7bJCV2w
 
 <ul>
 <li>
+Fixed a bug that caused SA to crash when doing heat races.
+</li>
+<li>
 Added color coded drop down for multi-class
 </li>
 <li>
