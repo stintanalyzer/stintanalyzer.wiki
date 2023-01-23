@@ -3,7 +3,7 @@ Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <h2>2.2.1.19</h2>
 <ul>
 <li>
-HOT FIX - Found a issue if using Metric measurements that could cause the app to crash or not count your laps.  I apologize if this caused you issues.
+HOT FIX - Found a issue if using Metric measurements that could cause the app to crash or not count your laps.  I apologize if this caused you issues. Thanks to Sam K for helping me find the issue.
 </li>
 </ul>
 <h2>2.2.1.18</h2>
