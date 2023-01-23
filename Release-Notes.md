@@ -1,7 +1,6 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
-<h2>2.2.1.18<h2>
-
+<h2>2.2.1.18</h2>
 Video talking about the new features in 2.2.1.18.  
 https://youtu.be/EgHa7bJCV2w
 
