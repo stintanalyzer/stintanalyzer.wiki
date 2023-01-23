@@ -1,5 +1,11 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.19</h2>
+<ul>
+<li>
+HOT FIX - Found a issue if using Metric measurements that could cause the app to crash or not count your laps.  I apologize if this caused you issues.
+</li>
+</ul>
 <h2>2.2.1.18</h2>
 Video talking about the new features in 2.2.1.18.  
 https://youtu.be/EgHa7bJCV2w
