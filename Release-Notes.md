@@ -1,5 +1,29 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.20</h2>
+I always try and help if you have issues with Stint Analyzer so reach out to me if you do.  Maybe sure and check out the FAQ if you are having trouble it has some common fixes.  <a href="https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ">https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ</a>
+<br>
+<br>
+One common issue is the configuration files gets corrupted.  This tells you how to fix that.
+<a href="https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ#i-am-getting-an-error-similar-to-the-one-below-when-starting-stint-analyzer">https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ#i-am-getting-an-error-similar-to-the-one-below-when-starting-stint-analyzer</a>
+<br>
+<br>
+
+<ul>
+<li>
+Tweaked on fuel usage some more. Mostly around caution laps. I recommend you turn on Do Not Count Cautions as it skews the data, but I also tweaked the fuel usage during a caution to hopefully get it more accurate.  
+</li>
+<li>
+New Feature: Ability to have a stint graph sent to discord at the end of a stint. Like the Auto Send Stint Summary, Auto Send Stint Graph will send a graph at the end of a stint. If you have ran multiple stints it will auto send all of your stints that you have ran on the graph. You can also right click on a stint and select Send Stint Graph to Discord. This will only send the single stint. To configure this go to Discord Settings. It uses the same settings as the Auto Send Stint Summary. You can choose Practice/Race/Both and the minimum number of laps.  It will go to the Stint Summary Channel.
+
+![image](https://user-images.githubusercontent.com/77160746/218200262-1914d1e3-04d2-40e5-91d7-d29cd234ff02.png)
+
+![image](https://user-images.githubusercontent.com/77160746/218202026-02d4ac3b-d707-492e-83f2-a374c0552dc2.png)
+
+![image](https://user-images.githubusercontent.com/77160746/218204513-801708cc-f235-4f9e-90cf-5a4ab1ef6bf2.png)
+
+</li>
+</ul>
 <h2>2.2.1.19</h2>
 <ul>
 <li>
