@@ -1,5 +1,11 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.21</h2>
+<ul>
+<li>
+Found a small bug in the auto send graph to discord function.  This has been corrected.
+</li>
+</ul>
 <h2>2.2.1.20</h2>
 I always try and help if you have issues with Stint Analyzer so reach out to me if you do.  Maybe sure and check out the FAQ if you are having trouble it has some common fixes.  <a href="https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ">https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ</a>
 <br>
