@@ -1,5 +1,30 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.22</h2>
+<br>
+<br>
+<b>I recommend you first be on 2.2.1.21 before upgrading to 2.2.1.22. </b>
+<br>
+<br>
+<b>What is in this version.</b>
+<br>
+<ul>
+<li>
+Moved most of the settings (100+) to be stored into an file now.  This file is located in Documents/StintAnalyzer/StintAnalyzer.saconfig.  I tried hard to make sure it copied the settings over from the old settings but there maybe an instance where that doesn't happen correctly.  This is mainly because the settings would sometimes become corrupt and users were having a hard time finding them. Also this will help with some things in the future as well.
+</li>
+<li>
+The stint data is now being compressed. This will take up less space.  You can still open older stint data but if you send someone stint data from this version and they are on a older version they will not be able to open.  
+</li>
+<li>
+Added the ability move the SA Database to a new folder.  Go to SA Configuration/Export.  New option to allow you to browse to a folder and attempt to move it to the new folder.  It will give you a message box saying this will take place immediately and then if it was successful or not.
+</li>
+<li> 
+Can now add the Team and Car Name to the Grid.  This is under SA Configuration/Grid Options.  The team and car name if selected will be added to the far right.  If you wish to move it just take the column and drag it to the desired location.  The team name should only show up during a team event.  
+</li>
+<li>
+Fixed a issue with the Auto send Graph to Discord where it would send the graph too often
+</li>
+</ul>
 <h2>2.2.1.21</h2>
 <ul>
 <li>
