@@ -1,8 +1,12 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+<h2>2.2.1.23</h2>
+<ul>
+<li>
+Fixed a issue that could cause the database file to not get created in some cases.  If you are having issues with SA closing after a switch from one session to another this might be the fix for you.  If you are still having issues please either contact me directly on iRacing or use the Help/Contact Support.
+</li>
+</ul>
 <h2>2.2.1.22</h2>
-<br>
-<br>
 <b>I recommend you first be on 2.2.1.21 before upgrading to 2.2.1.22. </b>
 <br>
 <br>
