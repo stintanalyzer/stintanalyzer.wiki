@@ -1,5 +1,25 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 <br>
+If you are having trouble please visit the FAQ Page.
+[https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
+<h2>2.2.1.25</h2>
+<ul>
+<li>
+This is an attempt to fix an issue when someone has invalid characters in their setup name, driver name, or team name and not allowing SA to function. If you have trouble with this version please let me know you can always go back to the previous version.
+</li>
+<li>
+Fixed an issue with the tire temps being incorrect on the setup comparison screen
+</li>
+</ul>
+<h2>2.2.1.24</h2>
+<ul>
+<li>
+Minor bug fixes.
+</li>
+<li>
+All previous versions were set to expire on 7/1/2023.  I have bumped this date up to 7/1/2024 in this version.  After 7/1/2023 all previous versions will no longer work.  This was to keep from supporting old versions of the software and to help protect against changes in technology like new OS versions and/or iRacing SDK changes.  
+</li>
+</ul>
 <h2>2.2.1.23</h2>
 <ul>
 <li>
