@@ -1,7 +1,8 @@
 Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
-<br>
+<br><br>
 If you are having trouble please visit the FAQ Page.
 [https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
+<br><br>
 <h2>2.2.1.25</h2>
 <ul>
 <li>
