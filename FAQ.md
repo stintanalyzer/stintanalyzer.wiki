@@ -1,3 +1,10 @@
+## I am getting an error similar to the one below when starting Stint Analyzer.
+`System.Configuration.ConfigurationErrorsException: '.', hexadecimal value 0x00, is an invalid character. Line 12, position 1. (C:\Users\< username >\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\2.2.0.0\user.config** line 12)`
+<br><br>
+This means that your configuration file is corrupt. Delete the file listed in the error message. On your PC the directory structure will be different than the one below so make sure and go to the one listed and Delete the user.config file. <br>
+`C:\Users\<username>\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\x.x.x.x\user.config`
+To get to the folder in Windows Explorer you can type the following in the address bar: %localappdata%/Crixus_-_A_fictional_soft
+
 ## Why are you making this free
 Mainly because I don't want to feel obligated to make continual updates and bug fixes. I have a full time job and busy life already. I only get to race a few times a week so if I asked for a set price I would feel like I need to answer questions 24/7. If you like it you are more than welcome to make a donation like many have. You can make a donation via paypal to: [https://www.paypal.com/paypalme/ImRickyT](https://www.paypal.com/paypalme/ImRickyT)
 
@@ -46,13 +53,6 @@ If a driver leaves the team and you want the messages from this team member to s
 ## Sound volume for SA loud/quiet or select another sound device
 With Stint Analyzer open, on the taskbar right click on your sound speaker and select Open Sound Settings. Go down to the bottom where it says Advanced sound options and click App Volume and Device Preferences. Scroll down until you find Stint Analyzer. Here you can adjust the volume and which device the sounds play on. You might have to go into Stint Analyzer Configuration and click the Test Sound button at the top to make it show up because windows might want it to play a sound before it will pick it up. Also under Options/Stint Analyzer Configuration/Sound Options you can select the text to speech device.
   
-## I am getting an error similar to the one below when starting Stint Analyzer.
-`System.Configuration.ConfigurationErrorsException: '.', hexadecimal value 0x00, is an invalid character. Line 12, position 1. (C:\Users\< username >\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\2.2.0.0\user.config** line 12)`
-<br><br>
-This means that your configuration file is corrupt. Delete the file listed in the error message. On your PC the directory structure will be different than the one below so make sure and go to the one listed and Delete the user.config file. <br>
-`C:\Users\<username>\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\x.x.x.x\user.config`
-To get to the folder in Windows Explorer you can type the following in the address bar: %localappdata%/Crixus_-_A_fictional_soft
-
 ## How do I use a custom Discord emoji
 You need the emoji Id.  To get the emoji Id, in the message box type \:emoji_shortcut: and it will return the id that will look something like <:emoji_shortcut:999999999>. The short cut can be gotten by clicking on the emoji button and then hovering over the emoji.  At the bottom it will display the shortcut name.  
 
