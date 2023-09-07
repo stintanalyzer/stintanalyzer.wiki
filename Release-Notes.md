@@ -3,6 +3,12 @@ Video explaining what it is and how it works.  https://youtu.be/wyMdxuxK__U
 If you are having trouble please visit the FAQ Page.
 [https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
 <br><br>
+<h2>2.2.1.26</h2>
+<ul>
+<li>
+Added a new option under the Options menu to Ignore Sounds Options and Ignore Region Settings.  Basically, I had a user that SA was crashing when trying to load the sound device listing in the SA Config screen. In case this problem happens to anyone else this will bypass trying to load the sound devices and regions settings. I included region settings because both region and sound settings are not normal processes and I thought something could cause an issue in the future. You only need to select these new options if you are having a issue with SA crashing when going into the SA Config screen.  
+</li>
+</ul>
 <h2>2.2.1.25</h2>
 <ul>
 <li>
