@@ -7,7 +7,7 @@ If you are having trouble please visit the FAQ Page.
 <h2>2.2.1.27</h2>
 <ul>
 <li>
-Fixed a bug when Right clicking on a single stint to send the graph to discord it was always picking up the first stint. This should now send the correct graph for the correct stint.  
+Fixed a bug when Right clicking on a single stint to send the graph to discord it was always picking up the first stint. This should now send the correct graph for the correct stint. Thanks Geoff
 </li>
 </ul>
 <h2>2.2.1.26</h2>
