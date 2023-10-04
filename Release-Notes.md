@@ -12,6 +12,7 @@ Fixed an issue with the Sim Time of Day being cut off on the main grid screen
 <li>
 Added the Sim Time of Day to the Race overlay
 </li>
+</ul>
 
 <h2>2.2.1.27</h2>
 <ul>
