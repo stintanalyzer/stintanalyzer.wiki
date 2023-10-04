@@ -4,6 +4,15 @@ If you are having trouble please visit the FAQ Page.
 [https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
 <br><br>
 
+<h2>2.2.1.28</h2>
+<ul>
+<li>
+Fixed an issue with the Sim Time of Day being cut off on the main grid screen
+</li>
+<li>
+Added the Sim Time of Day to the Race overlay
+</li>
+
 <h2>2.2.1.27</h2>
 <ul>
 <li>
