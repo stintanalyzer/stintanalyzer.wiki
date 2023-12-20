@@ -4,6 +4,14 @@ If you are having trouble please visit the FAQ Page.
 [https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ](https://github.com/stintanalyzer/stintanalyzer/wiki/FAQ)
 <br><br>
 
+<h2>2.2.1.29</h2>
+I haven't been real active on iRacing in a while.  I've still been hanging around and keeping up with the activity just haven't raced in quiet some time. My interest in iRacing isn't what it used to be. I considered re-writing SA from scratch because I've learned so much on this journey and know there are a lot of things that could be improved and made more efficient but haven't really found the motivation to do that yet.  I haven't gotten a lot of bugs in the past few months so I hope everything is working well.  I don't know what if any changes will be needed for rain when it comes. I hope everyone has a Merry Christmas and Happy New Year! 
+<ul>
+<li>
+Fixed a small bug if you clicked on the navigation bar you would get an error.  You could click continue and the app still worked but cleaned that up.
+</li>
+</ul>
+
 <h2>2.2.1.28</h2>
 <ul>
 <li>
