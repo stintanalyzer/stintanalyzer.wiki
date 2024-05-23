@@ -6,7 +6,7 @@ If you are having trouble please visit the FAQ Page.
 <h2>2.2.1.30</h2>
 No new features, just extending the expiring date to 07/01/2025.  I put an expire date on the app in case iRacing changes anything and breaks the app in the future.
 
-Life has really gotten in the way of making any new enhancements to this app and I don't see that changing in the new future. 
+Life has really gotten in the way of making any new enhancements to this app and I don't see that changing in the near future. 
 
 <h2>2.2.1.29</h2>
 I haven't been real active on iRacing in a while.  I've still been hanging around and keeping up with the activity just haven't raced in quiet some time. My interest in iRacing isn't what it used to be. I considered re-writing SA from scratch because I've learned so much on this journey and know there are a lot of things that could be improved and made more efficient but haven't really found the motivation to do that yet.  I haven't gotten a lot of bugs in the past few months so I hope everything is working well.  I don't know what if any changes will be needed for rain when it comes. I hope everyone has a Merry Christmas and Happy New Year! 
