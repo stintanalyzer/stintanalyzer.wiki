@@ -5,6 +5,8 @@ This means that your configuration file is corrupt. Delete the file listed in th
 `C:\Users\<username>\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\x.x.x.x\user.config`
 To get to the folder in Windows Explorer you can type the following in the address bar: %localappdata%/Crixus_-_A_fictional_soft
 
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/U91ALpMEiDQ/0.jpg)](https://www.youtube.com/watch?v=U91ALpMEiDQ "Video Title")
+
 ## Why are you making this free
 Mainly because I don't want to feel obligated to make continual updates and bug fixes. I have a full time job and busy life already. I only get to race a few times a week so if I asked for a set price I would feel like I need to answer questions 24/7. If you like it you are more than welcome to make a donation like many have. You can make a donation via paypal to: [https://www.paypal.com/paypalme/ImRickyT](https://www.paypal.com/paypalme/ImRickyT)
 
