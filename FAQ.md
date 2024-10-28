@@ -1,9 +1,14 @@
 ## I am getting an error similar to the one below when starting Stint Analyzer.
-`System.Configuration.ConfigurationErrorsException: '.', hexadecimal value 0x00, is an invalid character. Line 12, position 1. (C:\Users\< username >\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\2.2.0.0\user.config** line 12)`
-<br><br>
-This means that your configuration file is corrupt. Delete the file listed in the error message. On your PC the directory structure will be different than the one below so make sure and go to the one listed and Delete the user.config file. <br>
-`C:\Users\<username>\AppData\Local\Crixus_-_A_fictional_soft\StintAnalyzer.exe_Url_0ea5j2reaqqnidd1gcin12lnwfytqdzy\x.x.x.x\user.config`
-To get to the folder in Windows Explorer you can type the following in the address bar: %localappdata%/Crixus_-_A_fictional_soft
+I'm getting an error as soon as Stint Analyzer start. 
+
+This probably means that one of your configuration files is corrupt. 
+* First Close Stint Analyzer
+* Open Windows Explorer type this in the address bar: `%localappdata%/Crixus_-_A_fictional_soft'
+* Delete all the folders/files in this folder.
+
+If that does not work
+* Go to Documents/StintAnalyzer 
+* rename StintAnalyzer.saconfig to StintAnalyzer.saconfigold 
 
 Click the image below to see a YouTube video to show you how to fix.
 
