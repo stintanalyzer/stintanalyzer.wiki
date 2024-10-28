@@ -7,8 +7,9 @@ This probably means that one of your configuration files is corrupt.
 * Delete all the folders/files in this folder.
 
 If that does not work
+* Close Stint Analyzer
 * Go to Documents/StintAnalyzer 
-* rename StintAnalyzer.saconfig to StintAnalyzer.saconfigold 
+* Rename StintAnalyzer.saconfig to StintAnalyzer.saconfigold 
 
 Click the image below to see a YouTube video to show you how to fix.
 
